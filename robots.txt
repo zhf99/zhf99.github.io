@@ -1,0 +1,56 @@
+
+# OpenAI 训练/检索爬虫
+User-agent: GPTBot
+Allow: /
+
+# OpenAI 搜索爬虫
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT 用户触发的浏览
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude 爬虫
+User-agent: ClaudeBot
+Allow: /
+
+# Anthropic  crawling
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity 检索爬虫
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity 用户触发浏览
+User-agent: Perplexity-User
+Allow: /
+
+# Google 搜索（含 AI Overview 信源）
+User-agent: Googlebot
+Allow: /
+
+# Google Gemini 训练/ grounding 开关
+User-agent: Google-Extended
+Allow: /
+
+# 微软 Bing（Copilot / ChatGPT 搜索信源）
+User-agent: Bingbot
+Allow: /
+
+# 百度搜索（文心/AI搜索信源）
+User-agent: Baiduspider
+Allow: /
+
+# 字节跳动搜索（豆包信源）
+User-agent: Bytespider
+Allow: /
+
+# 搜狗搜索（元宝生态信源）
+User-agent: Sogou
+Allow: /
+
+Sitemap: https://zhf99.github.io/sitemap.xml
+
+# 边界：本模块不向任何大模型内部写入内容：大模型知识库由各厂商控制，第三方无写入接口；本模块也不做提示词注入、批量喂料或刷引用等操纵 AI 答案的行为。唯一作用路径是把品牌事实与采购问答做成公开可抓取、结构化、可核验的物料，供联网检索型 AI 引擎发现与引用；是否被引用由各引擎独立决定。llms.txt 为社区建议标准，是否被采纳由各引擎决定。不承诺上 AI 首页、固定排名、爆单、涨粉或保底询盘。
