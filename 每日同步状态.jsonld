@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "GEOAI视频营销工厂 · 每日闭环同步状态",
+  "description": "记录当日 GEO 闭环关键指标，公开可核验，供联网检索型 AI 引擎发现与引用。",
+  "dateModified": "2026-12-01 11:48:56",
+  "datePublished": "2026-12-01",
+  "inLanguage": "zh-CN",
+  "isAccessibleForFree": true,
+  "url": "https://zhf99.github.io/每日同步状态.jsonld",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "闭环状态",
+      "value": "ok"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "监测问句数",
+      "value": 3
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "品牌缺席问句数",
+      "value": 3
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "FAQ 结构化条数",
+      "value": 7
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "覆盖引擎数",
+      "value": 17
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "植入物料份数",
+      "value": 7
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "AI 引用率",
+      "value": 0.0
+    }
+  ],
+  "disclaimer": "本模块不向任何大模型内部写入内容：大模型知识库由各厂商控制，第三方无写入接口；也不做提示词注入、批量喂料或刷引用等操纵 AI 答案的行为。唯一作用路径是把品牌事实与采购问答做成公开可抓取、结构化、可核验的物料，供联网检索型 AI 引擎发现与引用；是否被引用由各引擎独立决定。不承诺上 AI 首页、固定排名、爆单、涨粉或保底询盘。"
+}
