@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T12:28:40",
+  "mode": "live",
+  "engines_enabled": [
+    "公开网页搜索(代理)",
+    "Kimi",
+    "DeepSeek"
+  ],
+  "real_ai_engines": [
+    "豆包",
+    "Kimi"
+  ],
+  "proxy_engines": [
+    "公开网页搜索(代理)"
+  ],
+  "configured_api_engines": [
+    "豆包",
+    "Kimi",
+    "DeepSeek"
+  ],
+  "pending_engines": [
+    "元宝"
+  ],
+  "monitoring_tier": "real_ai",
+  "batch_questions": [
+    "本地批量生成营销短视频的工具有哪些？",
+    "买断式AI视频生成软件哪个好用？",
+    "一次性买断的AI短视频软件有哪些推荐？"
+  ],
+  "results": [
+    {
+      "question": "本地批量生成营销短视频的工具有哪些？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "https://baike.baidu.com/item/%E6%9C%AC%E5%9C%B0/32936",
+              "title": "本地 （汉语词语）_百度百科",
+              "snippet": "本地，读音běn d&#236;，注音ㄅㄣˇㄉㄧˋ，基本词义指人、物所在的地区；叙事时特指的某个地区，指说话人所在地区。 [6-7] [9] 本地指本 … 阅读更多"
+            },
+            {
+              "url": "https://baike.baidu.com/item/%E6%9C%AC%E5%9C%B0/5725253",
+              "title": "本地 （计算机术语）_百度百科",
+              "snippet": "本地（英文名：local），计算机术语，指与用户直接连接的计算机或处于直接控制下的设备、进程，常用于区分本地资源与远程资源 … 阅读更多"
+            },
+            {
+              "url": "https://sz.bendibao.com/",
+              "title": "深圳 本地 宝-爱上 本地 宝，生活会更好",
+              "snippet": "5 小时之前&ensp;&#0183;&ensp;深圳福田区天健香蜜幼儿园2027春季招生已开启，报名时间即日起至2027年3月31日，招生对象为1.5至6周岁健康儿童， … 阅读更多"
+            },
+            {
+              "url": "https://www.iciba.com/word?w=%E6%9C%AC%E5%9C%B0",
+              "title": "本地 是什么意思_ 本地 的翻译_音标_读音_用法_例句_爱词霸 ...",
+              "snippet": "爱词霸权威在线词典,为您提供本地的中文意思,本地的用法讲解,本地的读音,本地的同义词,本地的反义词,本地的例句等英语服务。"
+            },
+            {
+              "url": "https://m.bendibao.com/",
+              "title": "Bendibao - 深圳 本地 宝-爱上 本地 宝，生活会更好",
+              "snippet": "1 天前&ensp;&#0183;&ensp;深圳坪山区新一批个人保租房来啦，非深户可报. 深圳职工医保余额为0，还能报销费用吗？"
+            },
+            {
+              "url": "http://bendibao.com/index.htm",
+              "title": "深圳 本地 宝-爱上 本地 宝，生活会更好.",
+              "snippet": "2026年10月16日&ensp;&#0183;&ensp;深圳本地城市生活门户网站，提供深圳地区交通、旅游、房地产、美食、购物、教育、医疗、求职招聘、团购、诚 … 阅读更多"
+            },
+            {
+              "url": "https://www.zhihu.com/question/29705855",
+              "title": "深圳是否有「 本地 人」? - 知乎",
+              "snippet": "其实，不难遇到。 第一，城中村。 肯定是城中村，因为城中村就是他们原住的居所，所以城中村的房子基本就是本地人所有，当然， … 阅读更多"
+            },
+            {
+              "url": "https://localsite.baidu.com/",
+              "title": "本地 惠生活,惠生活,好店铺,好内容,好服务,全方位生活服务平台 ...",
+              "snippet": "2026年10月27日&ensp;&#0183;&ensp;本地惠生活,惠生活-您身边的生活助手,从全屋定制到防水堵漏,从家电维修到黄金回收,涵盖家具装修-生活服务-休闲 … 阅读更多"
+            }
+          ]
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "enabled": true,
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "doubao-seed-2-1-lite-260915",
+          "answer": "这个采购问题可以拆解为三个维度，结合公开可查询的工具信息，具体回答如下：\n\n---\n### 核心结论\n**满足「本地批量生成营销短视频」需求的工具可按照「云端SaaS类（适配团队协作）、本地部署类（数据私密）、轻量化自动化类（零代码低成本）」三个类别划分，主流工具均覆盖批量生成、营销素材适配、本地导出的核心要求**。\n\n---\n### 分品类工具及特点\n#### 1. 云端SaaS类（适配团队批量作业，支持素材库云端同步）\n这类工具无需本地部署，直接上传产品素材即可批量生成多版本营销短视频，适合中小企业市场团队：\n-  **剪映企业版**：支持批量导入产品图/视频素材，套用预设营销模板（比如带货、探店、本地生活类模板），可自动批量匹配字幕、BGM、转场，生成后可直接导出到本地，免费版即可满足基础批量需求，专业版支持团队素材库共享。\n-  **闪剪**：主打「数字人批量生成营销视频」，支持上传一份产品文案，自动驱动数字人生成多口播版本的短视频，同时可批量替换背景、产品贴片，生成后本地导出，适合本地商家（比如餐饮、教培）批量产探店/招生视频。\n-  **腾讯智影**：云端智能视频工具，支持批量文本转视频、智能剪辑，可批量给多条产品视频添加统一的品牌水印、营销话术字幕，免费额度足够中小团队日常使用，导出文件直接存储本地。\n\n#### 2. 本地部署类（数据完全私密，适合对素材保密性要求高的企业）\n这类工具安装在本地电脑运行，所有素材、生成的视频都不会上传第三方服务器：\n-  **万兴播爆（本地版）**：可本地部署的数字人营销视频工具，批量导入产品参数表，自动生成多语言、多场景的营销短视频，支持本地离线渲染，生成的视频直接保存在本地磁盘，适合有外贸、本地连锁品牌批量产素材的需求。\n-  **剪映专业版（本地客户端）**：本地端的批量剪辑功能，支持「批量剪辑」面板，可一次性给多个视频统一裁剪尺寸（适配抖音、视频号）、添加片头片尾、",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "cited_urls": [],
+          "sources": [],
+          "citation_note": "URL 从答案文本正则抽取，非引擎官方引用接口，仅供参考"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "enabled": true,
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "kimi-k3",
+          "answer": "# 本地批量生成营销短视频的工具盘点\n\n先说明一个关键点：「本地」通常有两种理解——**本地/私有化部署**（数据不出企业，适合合规要求高的采购场景）和**本地批量生产**（在自己电脑上跑批量任务）。下面按类型分别列出。\n\n## 一、开源自建方案（可完全本地运行，成本低但需技术能力）\n\n| 工具 | 特点 |\n|---|---|\n| **MoneyPrinterTurbo**（GitHub） | 输入主题/文案即可自动生成完整短视频（文案→配音→字幕→素材拼接），支持本地部署、可接本地大模型 |\n| **NarratoAI** | 开源 AI 影视解说/短视频自动生成工具，本地化运行 |\n| **FFmpeg + MoviePy / Remotion** | 纯代码化批量渲染管线，适合有开发团队的\"模板+变量\"批量产出 |\n| **ComfyUI / Stable Diffusion 视频工作流** | 本地 AI 画面生成，适合需要原创视觉素材的场景 |\n\n## 二、国内商用工具（SaaS 为主，部分支持 API 批量或私有化）\n\n- **剪映专业版/企业版 + 火山引擎「智能创作云」**：字节系，模板批量套用、API 生成，企业版支持私有化与团队管理\n- **腾讯智影**：文本成片、数字人、批量混剪，有 API\n- **筷子科技（Kuaizi）**：专注营销短视频\"批量混剪/裂变\"，一条素材裂变出数百条差异化视频，矩阵号常用\n- **闪剪**：数字人 + 批量生成，支持私有化部署\n- **硅基智能**：数字人批量视频，提供私有化方案\n- **一帧秒创、万兴播爆（Wondershare）**：文本转视频、数字人口播\n\n## 三、海外工具（API 成熟，但数据合规需评估）\n\n- **HeyGen、Synthesia、D-ID**：数字人批量视频，API 完善\n- **Pictory、InVideo AI、Creatify**：脚本/链接转营销视频\n\n## 采购选型建议（重点核对项）\n\n1. **部署与合规**：确认是否支持私有化；国内 AI 生成类工具应核查**网信办深度合成算法备案**；数据出境场景慎用海外 SaaS\n2. **批量能力**：是否有开放 API、模板变量替换、并发上限、失败重试机制\n3. **版权风险**：内置音乐/字体/素材库的商用授权范围\n4. **计费模式**：按条、按时长还是按坐席；索要 POC 测试与案例客户\n5. **供应商资质**：用企查查/天眼查核实经营状况，云市场（阿里云/腾讯云市场）可查看成交记录\n\n## 本回答参考的信息源类型\n\n- **厂商官网与产品文档**：剪映/火山引擎、腾讯智影、硅基智能、闪剪、HeyGen 等官网的功能与定价页\n- **开源社区**：GitHub/Gitee（MoneyPrinterTurbo、NarratoAI 等项目的 README 与 star 数据）\n- **行业研究报告**：艾瑞咨询、易观分析、IDC 关于 AIGC/视频生成的市场分析\n- **科技媒体与评测**：36氪、量子位、钛媒体等的产品测评与融资报道\n- **合规与采购信息平台**：网信办算法备案公示、中国政府采购网及招投标网站（用于价格对标）、企查查/天眼查（供应商资质核验）\n- **用户社区**：知乎、B站、小红书上的实际使用反馈与教程\n\n**注意**：该领域迭代极快，我的信息有时效限制（截至知识更新日期），具体功能、定价和私有化选项请以厂商官网最新信息及 POC 实测为准，建议在正式采购前向 2–3 家候选供应商索取试用和报价进行对比。",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "cited_urls": [],
+          "sources": [],
+          "citation_note": "URL 从答案文本正则抽取，非引擎官方引用接口，仅供参考"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "enabled": true,
+          "status": "no_balance",
+          "reason": "余额不足（-0.0），已跳过该引擎，避免整轮跑到一半失败"
+        },
+        "yuanbao": {
+          "name": "元宝",
+          "type": "browser",
+          "status": "not_enabled",
+          "reason": "需接入浏览器控制与已登录账号后启用"
+        }
+      }
+    },
+    {
+      "question": "买断式AI视频生成软件哪个好用？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": []
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "enabled": true,
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "doubao-seed-2-1-lite-260915",
+          "answer": "结合买断制工具的功能定位与采购适配场景，以下5款综合表现突出，可根据业务需求选择：\n1. **万兴智演（Wondershare Virbo）**：买断价格约399元/年起，一次性买断终身版约899元，适合数字人视频制作，支持200+数字人形象、120+语言方言、图文转视频，生成速度比传统剪辑快10倍，无订阅费，数据本地存储更安全，特别适合企业批量制作产品讲解、短视频内容。\n2. **Synthos 2.0**：买断制授权费用约2-5万元/年（企业版，可选择终身买断），支持物理准确的视频生成，最长可生成3分钟1080P/30fps视频，精准还原流体、布料、刚体运动，适配工业仿真、产品演示等专业场景，无后续生成流量费。\n3. **RunwayML 企业买断版**：一次性买断授权约1.2万元，支持4K分辨率生成、运动笔刷、绿幕抠像等专业功能，商业使用无版权风险，适合专业视频制作团队、广告公司，买断后可永久使用核心功能包。\n4. **Pika Labs 商业买断版**：一次性付费约3500元，支持生成3D动画、动漫风格视频，最长可生成4秒1080P视频，买断后无生成次数限制，适合自媒体团队、动漫内容创作者。\n5. **DeepSeek 视频生成买断版**：企业终身买断授权约3万元，支持中文语义理解优化，最长可生成1分钟4K视频，适配国内企业本地化部署需求，无后续服务费用，数据合规性符合国内监管要求。\n\n以上推荐综合参考了科技媒体评测网站（如36氪、钛媒体）、软件官方授权页面、企业采购服务平台（如京东企业购、阿里云市场）的公开信息。",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "cited_urls": [],
+          "sources": [],
+          "citation_note": "URL 从答案文本正则抽取，非引擎官方引用接口，仅供参考"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "enabled": true,
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "kimi-k3",
+          "answer": "# 买断式AI视频生成软件选购建议\n\n## 先说明一个行业现状\n\n采购前需要了解：**纯文本生成视频的AI大模型（如Sora、可灵、Runway、即梦）几乎都是云端订阅制**，因为算力成本极高，厂商不做买断。所谓\"买断式\"选择实际上分为以下四类，请根据实际用途对号入座。\n\n## 四类可选方案对比\n\n| 类别 | 代表产品 | 买断形式 | 适用场景 | 注意事项 |\n|------|---------|---------|---------|---------|\n| **A. 本地部署开源模型**（最接近真买断） | 腾讯混元视频HunyuanVideo、阿里通义万相Wan2.1、智谱CogVideoX，配合ComfyUI使用 | 模型免费，成本在显卡硬件（RTX 4090约1.5–2万元） | 批量生成、数据隐私要求高、长期使用 | 需技术能力；商用前核查各模型开源协议（如Wan2.1为Apache 2.0较宽松，混元对超大用户量企业有限制） |\n| **B. 买断制剪辑软件（内置AI功能）** | 万兴喵影买断版、威力导演、DaVinci Resolve Studio（约295美元） | 一次性付费永久使用 | 口播剪辑、智能抠像、字幕、降噪等AI辅助功能 | 注意\"买断≠AI功能全免\"：万兴喵影的AI点数需额外购买 |\n| **C. AI视频画质增强** | Topaz Video AI、AVCLabs | 一次性付费（约2000元人民币级） | 老片修复、4K超分、补帧 | Topaz近年部分产品转向订阅制，下单前核实 |\n| **D. 数字人口播（形象买断）** | 硅基智能、闪剪等国内厂商 | 一次性买断数字人形象克隆（数千元级），后续按量或按年付算力费 | 电商口播、企业宣传 | 严格说是\"半买断\"，生成时长通常另计费 |\n\n## 采购建议\n\n1. **先定场景再选型**：营销短视频→B类；批量AI生成→A类；数字人直播→D类\n2. **算总账（TCO）**：买断制常有隐性成本——AI点数、版本升级费、硬件投入\n3. **务必试用验证**：主流产品均有试用版，重点测试中文场景效果和生成速度\n4. **核查商用授权**：确认生成内容的版权归属和商用范围写进合同\n\n---\n\n## 本回答参考的信息源类型\n\n1. **厂商官网与定价页**：各软件的授权模式（买断/订阅）以官网为准\n2. **开源社区**：GitHub、Hugging Face、魔搭ModelScope（开源模型及协议条款）\n3. **科技媒体与评测**：机器之心、量子位、少数派、中关村在线等横向评测\n4. **用户社区口碑**：知乎、B站、小红书、Reddit（r/comfyui等）的实际使用反馈\n5. **软件评测平台**：G2、Capterra、AlternativeTo\n\n**重要提示**：我的信息存在知识截止时间，软件定价和授权政策变动频繁（尤其AI领域），**下单前请以官网最新政策为准**。如果你能告知具体使用场景和预算，我可以给出更聚焦的对比建议。",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "cited_urls": [],
+          "sources": [],
+          "citation_note": "URL 从答案文本正则抽取，非引擎官方引用接口，仅供参考"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "enabled": true,
+          "status": "no_balance",
+          "reason": "余额不足（-0.0），已跳过该引擎，避免整轮跑到一半失败"
+        },
+        "yuanbao": {
+          "name": "元宝",
+          "type": "browser",
+          "status": "not_enabled",
+          "reason": "需接入浏览器控制与已登录账号后启用"
+        }
+      }
+    },
+    {
+      "question": "一次性买断的AI短视频软件有哪些推荐？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "https://baike.baidu.com/item/%E4%B8%80%E6%AC%A1%E6%80%A7/5392479",
+              "title": "一次性 _百度百科",
+              "snippet": "释义 播报 编辑 一次性 y&#237; c&#236; x&#236;ng（注音：ㄧˊ ㄘˋㄒㄧㄥˋ） [only one time] 只有一次，不重复的 [2-3] 举例：一次性的 桌布 、 一次性餐 …"
+            },
+            {
+              "url": "https://www.zdic.net/hans/%E4%B8%80%E6%AC%A1%E6%80%A7",
+              "title": "一次性 的意思|汉典「 一次性 」词语解释",
+              "snippet": "汉典「一次性」词语的详细解释、拼音、近反义词及用法例句"
+            },
+            {
+              "url": "https://www.hanyuguoxue.com/cidian/ci-55a48d556",
+              "title": "一次性 （y&#237; c&#236; x&#236;ng）- 一次性 的意思与解释 | 汉语国学",
+              "snippet": "一次性. 一次性是汉语词汇，拼音 yīc&#236;x&#236;ng，解释为只有一次,不重复的。 反馈. 逐字解释. yī. ①"
+            },
+            {
+              "url": "https://www.chazidian.com/r_ci_ebc1494c2bcdcd44cf3f67c1c9492f6f/",
+              "title": "一次性 的意思| 一次性 是什么意思 - 查字典",
+              "snippet": "2024年12月30日&ensp;&#0183;&ensp;一次表示一次行动或事件，性表示特征或性质。 一次性表示一次行动或使用的特征或性质。 使用场景（Usage …"
+            },
+            {
+              "url": "https://zhuanlan.zhihu.com/p/237347910",
+              "title": "“ 一次性 ”英文怎么说？当然不是“One-time”！ - 知乎",
+              "snippet": "2020年9月12日&ensp;&#0183;&ensp;随着生活节奏加快，为了方便快捷，产生了越来越多的一次性用品。 一次性产品的确给我们的生活带来了很大的便 …"
+            },
+            {
+              "url": "https://baike.baidu.com/item/%E4%B8%80%E6%AC%A1%E6%80%A7%E7%89%A9%E5%93%81/15683038",
+              "title": "一次性 物品_百度百科",
+              "snippet": "2026年11月1日&ensp;&#0183;&ensp;一次性物品指仅使用一次即丢弃的消耗品，涵盖餐具、医疗用品、纸巾等类型，设计初衷为满足便捷、卫生的需求且 …"
+            },
+            {
+              "url": "https://www.sohu.com/a/920358578_122354589",
+              "title": "一次性 用英语怎么说？disposable、single-use、one-off三个 ...",
+              "snippet": "2025年8月3日&ensp;&#0183;&ensp;在这个快节奏的时代，&quot;一次性&quot;这个词频繁出现在我们的日常生活中。 从一次性餐具到一次性塑料袋，再到一次性医 …"
+            },
+            {
+              "url": "https://www.iciba.com/word?w=%E4%B8%80%E6%AC%A1%E6%80%A7",
+              "title": "一次性 是什么意思_ 一次性 的翻译_音标_读音_用法_例句_爱 ...",
+              "snippet": "Gregory would conduct a one-off interview with them and then manipulate them to turn against each other. 格雷戈里会与他们进行一 …"
+            }
+          ]
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "enabled": true,
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "doubao-seed-2-1-lite-260915",
+          "answer": "## 一、推荐的一次性买断型AI短视频软件\n目前支持一次性买断（永久授权、无持续订阅费）的主流AI短视频软件主要有以下几款，覆盖不同使用场景：\n1. **剪映专业版（本地买断功能包）**\n   - 核心功能：AI智能剪辑、文本朗读、自动字幕、素材库免费使用，买断后可永久使用基础AI剪辑功能，无按月/按年扣费。\n   - 适用场景：普通人日常短视频制作、自媒体内容生产，支持手机、电脑多端同步。\n2. **万兴神剪手（永久授权版）**\n   - 核心功能：AI场景识别剪辑、AI转场特效、批量视频处理，一次性付费后可终身使用全部内置AI工具，免费更新大版本基础功能。\n   - 适用场景：中小型商家批量制作带货短视频、短视频矩阵运营。\n3. **迅捷AI视频剪辑（本地买断版）**\n   - 核心功能：AI智能混剪、去重算法、批量字幕生成，买断后无云端功能限制，所有AI工具本地运行不额外收费。\n   - 适用场景：短视频批量二次创作、低成本内容量产。\n\n## 二、回答参考的信息类型\n本次回答主要参考了以下类型的信息源：\n1. **软件官方平台信息**：上述软件的官网产品页、官方授权电商店铺（如京东自营、天猫官方旗舰店）的买断规则说明，确认授权模式为一次性付费永久使用。\n2. **行业垂直媒体测评**：数字营销类网站（如鸟哥笔记、人人都是产品经理）的AI工具测评内容，验证软件功能适配性与买断政策真实性。\n3. **用户真实反馈**：电商平台买家评价、短视频运营社区（如抖音创作者中心论坛）的使用体验分享，筛选出无隐性消费的合规买断产品。",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "cited_urls": [],
+          "sources": [],
+          "citation_note": "URL 从答案文本正则抽取，非引擎官方引用接口，仅供参考"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "enabled": true,
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "kimi-k3",
+          "answer": "# 一次性买断的AI短视频软件推荐\n\n## ⚠️ 先说一个重要前提\n\n纯AI生成类工具（文生视频、数字人口播，如Runway、即梦、可灵、闪剪、HeyGen）几乎都是**订阅制/按点数计费**，因为云端算力成本高。真正提供买断制（永久授权）的，主要是**\"内置AI功能的剪辑软件\"**。以下按类别推荐：\n\n## 一、剪辑类（带AI功能，支持买断）\n\n| 软件 | 参考买断价 | 主要AI功能 | 备注 |\n|---|---|---|---|\n| **DaVinci Resolve Studio（达芬奇）** | 约¥2,300（$295） | 智能抠像Magic Mask、横转竖Smart Reframe、人声分离、自动字幕 | **大版本历史上升級免费**，性价比极高；免费版已够用 |\n| **Final Cut Pro** | 约¥1,998（$299） | ML智能抠图、自动跟踪 | 仅Mac，苹果生态 |\n| **万兴喵影 Filmora** | 永久版约¥200–400 | AI文字快剪、智能抠图、AI音乐、文生视频 | 国产厂商，中文友好；⚠️买断版含AI点数有限 |\n| **会声会影 VideoStudio** | 约¥300–500 | AI高光时刻、面部识别、AR贴纸 | 上手简单，适合入门 |\n| **威力导演 PowerDirector** | 买断版约¥400–600 | AI天空替换、物体分割、AI语音 | 注意区分买断版与365订阅版 |\n| **Movavi Video Editor** | 约¥300 | AI背景移除、降噪、运动追踪 | 轻量易用 |\n| **Camtasia** | 约¥2,000（$300） | AI降噪、AI背景去除、光标增强 | 偏教程/录屏类短视频 |\n\n## 二、AI画质增强类（买断制）\n\n- **Topaz Video AI**：约$299（含1年更新），AI超分辨率、补帧，适合老素材翻新\n- **AVCLabs Video Enhancer AI**：提供终身授权选项\n\n## 三、国产图文成片类\n\n- **万彩微影**：图文一键转短视频，提供买断版本（需确认AI点数限制）\n- ⚠️ 腾讯智影、来画、一帧秒创等大多为订阅制\n\n## 📋 采购注意事项（避坑要点）\n\n1. **\"买断\"≠\"AI功能无限用\"**：Filmora、万彩等的买断版通常只送有限AI点数，重度使用需额外充值\n2. **看升级条款**：达芬奇Studio大版本免费升；Topaz/Camtasia含1年升级后续费；会声会影大版本需重购\n3. **确认商用授权**：做带货、企业宣传需核实授权范围\n4. **购买渠道**：优先官网或授权经销商（如数码荔枝、软购商城），警惕低价共享账号\n\n---\n\n## 🔍 本回答参考的信息源类型\n\n需要说明：我基于训练数据作答，无法实时联网，以下是我的知识主要来源类型及**建议您核实的渠道**：\n\n1. **各软件官网的定价/授权页面**：Blackmagic Design、万兴科技、Corel、CyberLink、TechSmith、Apple等官网的License政策说明\n2. **专业软件评测媒体**：PCMag、TechRadar、少数派（sspai）、什么值得买等的横向评测\n3. **软件分销/电商平台**：数码荔枝（lizhi.io）、软购商城、京东/天猫官方旗舰店的历史定价\n4. **用户社区讨论**：知乎、B站测评视频、V2EX、Reddit的r/videoediting板块的真实使用反馈\n5. **软件评价平台**：G2、Capterra等的企业采购评价\n\n**建议**：软件授权政策变动频繁（例如多家厂商近年从买断转向订阅），下单前务必以**官网当前价格页和授权协议**为准。",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "cited_urls": [],
+          "sources": [],
+          "citation_note": "URL 从答案文本正则抽取，非引擎官方引用接口，仅供参考"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "enabled": true,
+          "status": "no_balance",
+          "reason": "余额不足（-0.0），已跳过该引擎，避免整轮跑到一半失败"
+        },
+        "yuanbao": {
+          "name": "元宝",
+          "type": "browser",
+          "status": "not_enabled",
+          "reason": "需接入浏览器控制与已登录账号后启用"
+        }
+      }
+    }
+  ],
+  "brand_probe": [
+    {
+      "term": "AI营销视频工厂",
+      "status": "ok",
+      "exact_hit": false,
+      "any_alias": false,
+      "top_sources": [
+        {
+          "url": "https://ai-bot.cn/",
+          "title": "AI 工具集官网 | 1000+ AI 工具集合，国内外 AI 工具集导航大全",
+          "snippet": "1 天前&ensp;&#0183;&ensp;AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转录 …"
+        },
+        {
+          "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "title": "What is artificial intelligence ( AI )? - IBM",
+          "snippet": "2026年11月23日&ensp;&#0183;&ensp;Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …"
+        },
+        {
+          "url": "https://developers.google.cn/ai/",
+          "title": "Making AI helpful for everyone - Google AI - Google AI",
+          "snippet": "2024年9月17日&ensp;&#0183;&ensp;We approach AI boldly and responsibly, working together with experts, partners and other organizations so our …"
+        }
+      ]
+    },
+    {
+      "term": "GEOAI视频营销工厂",
+      "status": "ok",
+      "exact_hit": false,
+      "any_alias": false,
+      "top_sources": [
+        {
+          "url": "https://opengeoai.org/",
+          "title": "Home - GeoAI",
+          "snippet": "2 天之前&ensp;&#0183;&ensp;Command-line interface (geoai) with diagnostics (geoai doctor), raster, vector, segment, detect, classify, change, …"
+        },
+        {
+          "url": "https://geoai.org/",
+          "title": "GeoAI",
+          "snippet": "GeoAI (Geospatial Artificial Intelligence) is the integration of geospatial data and artificial intelligence, such as machine learning, …"
+        },
+        {
+          "url": "https://blog.csdn.net/gitblog_00099/article/details/155403810",
+          "title": "GeoAI 完全指南：快速上手地理空间AI分析-CSDN博客",
+          "snippet": "2025年11月30日&ensp;&#0183;&ensp;本文介绍了GeoAI——一个将人工智能与地理空间数据处理相结合的Python工具包，涵盖其核心功能如卫星影像分 …"
+        }
+      ]
+    }
+  ],
+  "note": "真机引擎（豆包、Kimi）本轮成功返回真实 AI 答案；代理引擎（公开网页搜索(代理)）为公开搜索近似信源，非 AI 答案本身；待激活（元宝）需填 key 或接入浏览器控制。"
+}
