@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-02",
+  "kind": "baseline",
+  "purpose": "零预算基线：DeepSeek 余额用尽已停用，真机回落 2 家常驻（豆包、Kimi）+ 公开搜索代理；与 v3（3 家/12 答案）不可跨版本比较",
+  "question_count": 3,
+  "questions": [
+    "本地批量生成营销短视频的工具有哪些？",
+    "买断式AI视频生成软件哪个好用？",
+    "一次性买断的AI短视频软件有哪些推荐？"
+  ],
+  "monitoring_tier": "real_ai",
+  "engines": {
+    "web_search": {
+      "status": "ok",
+      "answered": 3,
+      "mentioned": 0
+    },
+    "doubao": {
+      "status": "ok",
+      "answered": 3,
+      "mentioned": 0
+    },
+    "kimi": {
+      "status": "ok",
+      "answered": 3,
+      "mentioned": 0
+    },
+    "deepseek": {
+      "status": "no_balance",
+      "answered": 0,
+      "mentioned": 0,
+      "reason": "余额不足（-0.0），已跳过该引擎，避免整轮跑到一半失败"
+    },
+    "yuanbao": {
+      "status": "not_enabled",
+      "answered": 0,
+      "mentioned": 0
+    }
+  },
+  "citation_rate": 0.0,
+  "sov": null,
+  "geo_score": {
+    "score": 0.0,
+    "status": "ok",
+    "scale": "0-100（提及率40% + 位次25% + 信源佐证20% + 情感15%）",
+    "factors": {
+      "citation": {
+        "weight": 0.4,
+        "score": 0.0,
+        "note": "引用率 0.0（0/9，真机 2 家 + 代理 1 条）"
+      },
+      "position": {
+        "weight": 0.25,
+        "score": null,
+        "note": "无位次分级样本（无答案文本或品牌未被提及）"
+      },
+      "authority": {
+        "weight": 0.2,
+        "score": null,
+        "note": "无品牌提及样本，信源佐证不可计算"
+      },
+      "sentiment": {
+        "weight": 0.15,
+        "score": null,
+        "note": "无答案文本，情感不可评估"
+      }
+    },
+    "missing_factors": [
+      "position",
+      "authority",
+      "sentiment"
+    ],
+    "note": "缺失因子按剩余权重归一；评分是可测量因子的合成，不承诺任何引擎排名或引用结果。"
+  },
+  "no_history_compare": true,
+  "note": "引用率为真实值（已剔除问句自带品牌名的复述）。任何‘提升/变好’的表述必须等第二次同集复测后才有依据。",
+  "baseline_version": 4,
+  "engines_expanded": {
+    "at": "2026-12-02T12:28:40",
+    "removed": [
+      "deepseek"
+    ],
+    "real_ai_before": [
+      "doubao",
+      "kimi",
+      "deepseek"
+    ],
+    "real_ai_after": [
+      "doubao",
+      "kimi"
+    ],
+    "note": "DeepSeek 余额 0（HTTP 402）已停用；零预算方案下真机为豆包+Kimi 两家，另有公开搜索代理 1 条"
+  },
+  "rule": "只有同一基线版本、同一问句集、同一引擎集复测才可比；换引擎、换问句集、或某家少答一题即视为不可比。单次差值不叫提升，连续 3 次同向才叫趋势。",
+  "round_duration_sec": 431
+}
