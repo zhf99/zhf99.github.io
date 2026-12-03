@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "AI营销视频工厂 · GEO 监测状态（v4 基线锚点 + 同日复测）",
+  "name": "AI营销视频工厂 · GEO 监测状态（基线首轮）",
   "description": "记录 GEO 闭环的公开可核验指标。口径以 2026-12-02 v4 零预算基线为准，不夸大、不承诺。",
   "dateModified": "2026-12-03",
   "datePublished": "2026-12-02",
@@ -12,7 +12,7 @@
     {
       "@type": "PropertyValue",
       "name": "监测阶段",
-      "value": "v4 基线首轮（无历史可比）+ 2026-12-03 同集复测（comparable，仅内部判定，不对外作趋势结论）"
+      "value": "基线首轮（no_history_compare=true，无历史可比，不写提升/持平结论）"
     },
     {
       "@type": "PropertyValue",
@@ -53,31 +53,6 @@
       "@type": "PropertyValue",
       "name": "FAQ 结构化条数",
       "value": 8
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "最新复测日期",
-      "value": "2026-12-03"
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "最新复测答案数",
-      "value": 9
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "最新复测品牌提及数",
-      "value": 0
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "最新复测引用率",
-      "value": "0.0000（0/9）"
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "最新复测耗时（秒）",
-      "value": 198.5
     }
   ],
   "disclaimer": "本模块不向任何大模型内部写入内容：大模型知识库由各厂商控制，第三方无写入接口；也不做提示词注入、批量喂料或刷引用等操纵 AI 答案的行为。唯一作用路径是把品牌事实与问答做成公开可抓取、结构化、可核验的物料，供联网检索型 AI 引擎发现与引用；是否被引用由各引擎独立决定。公开搜索未检出不等于品牌在 AI 里缺席，真机数据才是依据。不承诺上 AI 首页、固定排名、必然被引用、询盘量或 API 调用量。"
