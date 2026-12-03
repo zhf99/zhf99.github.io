@@ -1,8 +1,8 @@
 {
-  "name": "AI营销视频工厂 · GEO 可核验监测结果（v4 基线首轮）",
+  "name": "AI营销视频工厂 · GEO 可核验监测结果（v4 基线锚点 + 2026-12-03 同集复测）",
   "description": "2026-12-02 v4 零预算基线的公开可核验监测结果。全部数字取自真机与 data 原始快照，未作推断。",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-03",
   "inLanguage": "zh-CN",
   "creator": {
     "@type": "SoftwareApplication",
@@ -133,7 +133,57 @@
       "url": "data/monitor_2026-12-02.json",
       "sha256": "02b07f1612f02a3177f95b100a9d8ff9c2b0bd3e62279f44285d05e4beb85b53",
       "note": "此文件是各 AI 引擎回答的逐字原始快照，用于核验真实性。其中出现的第三方平台名与旧品牌名均为 AI 回答自行提及或品牌探针字段，不代表本产品的分发渠道或现用品牌，本产品口径见 brand.json 与 T-01 事实卡。"
+    },
+    {
+      "name": "2026-12-03 复测原始快照（AI 回答逐字留痕）",
+      "url": "data/monitor_2026-12-03.json",
+      "sha256": "2094b8cd1730a33633fcbb28d3814e51a54df3f709d67d9fdb53d68a4a4cc2d0"
+    },
+    {
+      "name": "2026-12-03 复测证据链（逐题逐引擎哈希与命中判定）",
+      "url": "data/evidence_2026-12-03.json",
+      "sha256": "3f99a5593d556c78f3c0fded09992a2d890ddc5f6bf6a2bf1ac3d0202ae1a177"
     }
   ],
-  "disclaimer": "本页面仅公开已复核的 v4 真机与 data 观测数据。收录与引用由各引擎独立决定，不作承诺；基线首轮无历史可比，不对外作趋势判断。不向大模型内部写入内容，不做提示词注入、批量喂料或刷引用；公开搜索代理不计入真机分母。"
+  "disclaimer": "本页面仅公开已复核的 v4 真机与 data 观测数据。收录与引用由各引擎独立决定，不作承诺；基线首轮无历史可比，不对外作趋势判断。不向大模型内部写入内容，不做提示词注入、批量喂料或刷引用；公开搜索代理不计入真机分母。",
+  "latestRun": {
+    "date": "2026-12-03",
+    "relationship": "comparable",
+    "comparisonRule": "同问句集 + 同引擎集 + 同答案数 才可比；单次差值不构成变化，连续 3 次同向才称趋势",
+    "question_count": 3,
+    "answer_count": 9,
+    "mention_count": 0,
+    "citation_rate": "0.0000（0/9）",
+    "round_duration_sec": 198.5,
+    "engines_answered": {
+      "web_search": 3,
+      "doubao": 3,
+      "kimi": 3
+    },
+    "runSnapshotSha256": "2094b8cd1730a33633fcbb28d3814e51a54df3f709d67d9fdb53d68a4a4cc2d0",
+    "runSnapshotSha256Note": "规范化 JSON（sort_keys、紧凑分隔符）哈希，与 GEO自动化引擎 verify 输出同口径",
+    "runSnapshotFileSha256": "4ab6f3857c9773b7e4a86276825df7cff3119af90187e874e1437582d2853d65"
+  },
+  "runHistory": [
+    {
+      "date": "2026-12-02",
+      "label": "v4 零预算基线首轮",
+      "answer_count": 9,
+      "mention_count": 0,
+      "citation_rate": "0.0（0/9）",
+      "round_duration_sec": 431,
+      "no_history_compare": true,
+      "runSnapshotSha256": "02b07f1612f02a3177f95b100a9d8ff9c2b0bd3e62279f44285d05e4beb85b53"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "v4 基线锚点下的同集复测",
+      "answer_count": 9,
+      "mention_count": 0,
+      "citation_rate": "0.0000（0/9）",
+      "round_duration_sec": 198.5,
+      "relationship": "comparable",
+      "runSnapshotSha256": "2094b8cd1730a33633fcbb28d3814e51a54df3f709d67d9fdb53d68a4a4cc2d0"
+    }
+  ]
 }
