@@ -1,18 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://zhf99.github.io/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url><loc>https://zhf99.github.io/llms.txt</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zhf99.github.io/llms-full.txt</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zhf99.github.io/robots.txt</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://zhf99.github.io/structured-data.jsonld</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zhf99.github.io/AI可读结构化数据.jsonld</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zhf99.github.io/全引擎覆盖清单.md</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zhf99.github.io/每日同步状态.jsonld</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://zhf99.github.io/monitoring-results.json</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://zhf99.github.io/监测结果.jsonld</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://zhf99.github.io/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>https://zhf99.github.io/llms.txt</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zhf99.github.io/llms-full.txt</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zhf99.github.io/robots.txt</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://zhf99.github.io/structured-data.jsonld</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zhf99.github.io/AI可读结构化数据.jsonld</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zhf99.github.io/全引擎覆盖清单.md</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zhf99.github.io/每日同步状态.jsonld</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zhf99.github.io/monitoring-results.json</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zhf99.github.io/监测结果.jsonld</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zhf99.github.io/口径更正声明.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
