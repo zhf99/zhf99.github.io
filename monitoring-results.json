@@ -161,7 +161,7 @@
     "questionSet": "std12",
     "questionSetLabel": "首轮标准集 12 问句",
     "relationship": "not_comparable",
-    "relationshipNote": "问句集与基线不同：12 条 vs 3 条，不与 v4 基线做环比",
+    "relationshipNote": "问句集与基线不同：12 条 vs 3 条，按不可比处理",
     "comparisonRule": "同问句集 + 同引擎集 + 同答案数 才可比；单次差值不构成变化，连续 3 次同向才称趋势",
     "question_count": 12,
     "answer_count": 48,
