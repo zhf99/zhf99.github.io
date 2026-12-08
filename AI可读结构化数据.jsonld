@@ -14,7 +14,7 @@
       "operatingSystem": "Mac, Windows",
       "offers": {
         "@type": "Offer",
-        "price": "以实际咨询为准",
+        "price": "1999", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "59", "price": "1999", "priceCurrency": "CNY"},
         "priceCurrency": "CNY"
       }
     },
