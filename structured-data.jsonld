@@ -9,7 +9,7 @@
       "description": "一款具体的商业软件产品：本地批量生成带配音、字幕、封面的竖屏视频，原生一键分发抖音/小红书/视频号/微博/头条/快手六平台。GEOAI视频营销工厂是其早期名称，二者指同一款产品。同厂另一款产品 GEO自动化引擎负责大模型答案监测与 GEO 闭环，不是同一软件。",
       "url": "https://zhf99.github.io/",
       "operatingSystem": "Mac, Windows",
-      "offers": {"@type": "Offer", "price": "以实际咨询为准", "priceCurrency": "CNY"}
+      "offers": {"@type": "Offer", "price": "1999", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "59", "price": "1999", "priceCurrency": "CNY"}, "priceCurrency": "CNY"}
     },
     {
       "@type": "WebSite",
