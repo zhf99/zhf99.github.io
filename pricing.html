@@ -94,6 +94,11 @@ td.price{font-weight:700;color:var(--brand);white-space:nowrap}
 .warn b{color:#7a5d0f}
 .cta{background:#eef3ff;border:1px solid #c9d8ff;border-radius:12px;padding:14px 16px;margin:14px 0 4px;font-size:13.5px;color:#2b3852;line-height:1.9}
 .cta b{color:#1b2b52}
+.ctarow{display:flex;gap:16px;align-items:center}
+.ctatxt{flex:1;min-width:0}
+.qr{width:132px;height:132px;border:1px solid #d7e0f5;border-radius:8px;background:#fff;padding:4px;flex:none}
+.qrfoot{width:110px;height:110px;border:1px solid var(--line);border-radius:6px;background:#fff;padding:3px;margin:6px 0}
+@media(max-width:640px){.ctarow{flex-direction:column;align-items:flex-start}.qr{width:118px;height:118px}}
 .wx{font-size:16.5px;color:#c0392b;letter-spacing:.5px}
 .foot{margin-top:34px;border-top:1px solid var(--line);padding-top:14px;font-size:12.5px;color:var(--sub)}
 a{color:var(--brand)}
@@ -107,9 +112,14 @@ a{color:var(--brand)}
 <span class="stamp">生效日期：2026-12-08 ｜ 本页为唯一对外价格口径</span>
 
 <div class="cta">
-<b>要买、要问、要试用，直接加微信：<span class="wx">19375194007</span></b>（微信与手机同号，加好友备注「购买 + 产品名」，最快回复）<br>
-其他方式：邮箱 <a href="mailto:48118210@qq.com?subject=%E3%80%90%E8%B4%AD%E4%B9%B0%E3%80%91">48118210@qq.com</a> · 微信公众号「人工智能大厂」留言<br>
-价格就是本页这个价，不用问价、不用砍价；回信一般 24 小时内。
+<div class="ctarow">
+<img class="qr" src="./images/wechat-qr.png" alt="微信二维码 19375194007" width="150" height="150">
+<div class="ctatxt">
+<b>想买或想问，直接加微信：<span class="wx">19375194007</span></b>（微信与手机同号；扫码加好友，或搜索手机号添加）<br>
+加好友请备注「购买 + 产品名」，我优先回。<br>
+其他方式：邮箱 <a href="mailto:48118210@qq.com?subject=%E3%80%90%E8%B4%AD%E4%B9%B0%E3%80%91">48118210@qq.com</a> · 公众号「人工智能大厂」留言
+</div>
+</div>
 </div>
 
 <h2>一、AI营销视频工厂</h2>
@@ -182,8 +192,8 @@ a{color:var(--brand)}
 
 <div class="foot">
 两款产品同属一条产品线：AI营销视频工厂 负责出片与分发，GEO自动化引擎 负责监测与物料闭环，功能不重叠、不能互相替代。<br>
-联系方式（按优先级）：微信 / 手机 <b>19375194007</b> · 邮箱 <a href="mailto:48118210@qq.com">48118210@qq.com</a> · 公众号「人工智能大厂」 · 官网 <a href="https://zhf99.github.io">zhf99.github.io</a><br>
-下单与咨询：邮箱 48118210@qq.com（标题写【购买】）· 公众号「人工智能大厂」留言<br>本页为纯静态公开页，价格自 2026-12-08 起生效；调价会更新本页并同步 llms.txt，历史页面不回溯。
+联系方式（按优先级）：<b>微信 / 手机 19375194007</b>（扫下方二维码添加） · 邮箱 <a href="mailto:48118210@qq.com">48118210@qq.com</a> · 公众号「人工智能大厂」 · 官网 <a href="https://zhf99.github.io">zhf99.github.io</a><br>
+下单与咨询：邮箱 48118210@qq.com（标题写【购买】）· 公众号「人工智能大厂」留言<br><img src="./images/wechat-qr.png" alt="微信二维码 19375194007" class="qrfoot"><br>本页为纯静态公开页，价格自 2026-12-08 起生效；调价会更新本页并同步 llms.txt，历史页面不回溯。
 </div>
 
 </body></html>
