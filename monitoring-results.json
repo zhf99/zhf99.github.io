@@ -204,19 +204,19 @@
     "relationshipNote": "问句集与基线不同：12 条 vs 3 条，按不可比处理",
     "comparisonRule": "同问句集 + 同引擎集 + 同答案数 才可比；单次差值不构成变化，连续 3 次同向才称趋势",
     "question_count": 12,
-    "answer_count": 47,
+    "answer_count": 43,
     "mention_count": 0,
-    "citation_rate": "0.0000（0/47）",
-    "round_duration_sec": 314.9,
+    "citation_rate": "0.0000（0/43）",
+    "round_duration_sec": 700.9,
     "engines_answered": {
-      "web_search": 11,
+      "web_search": 7,
       "zhipu": 12,
       "siliconflow": 12,
       "hunyuan": 12
     },
-    "runSnapshotSha256": "fc4c457547532340037874e81398908f13f3a6b6a22f99583ab98cb0718938fc",
+    "runSnapshotSha256": "244f61f620633800668f9d608f05e159457d0555aec08708b17c841950413bf9",
     "runSnapshotSha256Note": "规范化 JSON（sort_keys、紧凑分隔符）哈希，与 GEO自动化引擎 verify 输出同口径",
-    "runSnapshotFileSha256": "15b11ec7f4b16722d30d9268094848918919486c7f170aafb57e8fb65f672872"
+    "runSnapshotFileSha256": "c4d3b31afa98b7d9d1e8397d4a861d01e19a9e954d66dfadc6a01866082f014b"
   },
   "runHistory": [
     {
