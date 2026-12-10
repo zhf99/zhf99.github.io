@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "kind": "evidence",
   "question_set_sha256": "70e6e2ce15579914cbc2c4de84ada1d14863aa1b74a595e4ddb820783dba88fb",
-  "monitor_sha256": "d6c1d1958b01120aec72ee266a4f56ae34c5580558d94a6aafd36e1ed0c68f9b",
+  "monitor_sha256": "93d1e4c2635ac4a086861f44a9b311e130acb2885ff4cebb9b03130d4a9f77de",
   "engine_set": [
     "硅基流动",
     "智谱GLM",
@@ -27,15 +27,13 @@
       "cited_urls": [],
       "sources": [
         "https://ai-bot.cn/",
-        "https://www.doubao.com/",
         "https://www.deepseek.com/",
+        "https://www.doubao.com/",
+        "https://www.kimi.com/",
         "https://ai.baidu.com/",
-        "http://ai.tencent.com/",
-        "https://www.zhihu.com/question/591009674",
-        "https://blog.csdn.net/Libra1313/article/details/148059623",
-        "https://www.kimi.com/"
+        "https://www.zhihu.com/question/591009674"
       ],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -51,7 +49,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -67,7 +65,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -83,7 +81,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -92,14 +90,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "d3d042b02029ac84de3315972b51357f50343a124666c51468fefa0f1c077dc9",
-      "answer_chars": 468,
+      "answer_sha256": "c2d4915380e67228276ff8356a973de6ec13b0e74f2496f403cbea6825e700e3",
+      "answer_chars": 543,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -108,14 +106,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "6aaf22eeb1042d09b7902a5eb74aa853da07120c0bdf83d228caab2117be2861",
-      "answer_chars": 271,
+      "answer_sha256": "fbfcc1ea348e19fba0a202be10036f3f6a326d3ae1d4f8592e29735ea9f5f9d8",
+      "answer_chars": 314,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -131,7 +129,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -147,7 +145,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂怎么样？买断版值不值？",
@@ -156,14 +154,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "b466022789e086ee11f601040776184b6c8066c4d65cd5f2dd6564e3343654b0",
-      "answer_chars": 380,
+      "answer_sha256": "45430b0be4cab53cda31534d4483539d1cc8a2186756ef22f50bd0bf493dd248",
+      "answer_chars": 504,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -179,7 +177,7 @@
       "mention_note": null,
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -195,7 +193,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -211,7 +209,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -227,7 +225,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -236,14 +234,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "6a8a6208042458378c75a4e447ed2d77a9e5a437a91a50a5a210e5a03fdcf0ab",
-      "answer_chars": 641,
+      "answer_sha256": "522eab35d4c7b70b2d8f6eb0012342930f929574cfd60a8c09948171e900f903",
+      "answer_chars": 387,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -252,14 +250,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "08cc8e556bcc977e90b39498b08dce0e398fe3c9650697b208a4e0e22de9729a",
-      "answer_chars": 401,
+      "answer_sha256": "7c61b0ca5e047a630a4a1fa231fa4a552a760e83ce86da87abdf3429c41e0c30",
+      "answer_chars": 396,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -275,7 +273,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -291,7 +289,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地批量生成营销短视频的工具有哪些？",
@@ -300,14 +298,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "d775da5f2a3cd59216a945ee6a5f0208b574cb5d9d53b2eaf22f1cec9f062a72",
-      "answer_chars": 2993,
+      "answer_sha256": "6fdd81d5f886be4df916355629b08a0de5f64a6fa497344bb5ea4aa2e42bc8f7",
+      "answer_chars": 2882,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -327,7 +325,7 @@
         "https://zhuanlan.zhihu.com/p/1937961649282737642",
         "https://wenku.baidu.com/view/bf77db615c1b6bd97f192279168884868662b857.html"
       ],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -343,7 +341,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -359,7 +357,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -375,7 +373,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -384,14 +382,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "b782e2494a7ef0d0e7dc70f070ddd7432b0545e43b487129f3162334003fe67a",
-      "answer_chars": 530,
+      "answer_sha256": "84ce71e8566d4a548c2e42f537e7d06ad125d58f3395dab697092752d2ffd7bd",
+      "answer_chars": 517,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -400,14 +398,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "b1a35668ed0c81a0ff0dd92de523f0ea3e8fbe6a840edce4c8709ba21f2e3546",
-      "answer_chars": 310,
+      "answer_sha256": "4877fb0fcfa7c219489a592dd7881800bab3c14afa36956f2b9f36d18687ba5f",
+      "answer_chars": 182,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -423,7 +421,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -439,7 +437,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "买断式AI视频生成软件哪个好用？",
@@ -448,14 +446,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "8efbecbbba3f295218fdbfaa7c55bc057faa880d13e6266e0b3ba47a345343b6",
-      "answer_chars": 2918,
+      "answer_sha256": "8d16a8fa77be0f2286bd8d502a2c1456779a14da222bfc1fac933ef56fb8b982",
+      "answer_chars": 655,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -471,7 +469,7 @@
       "mention_note": null,
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -487,7 +485,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -503,7 +501,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -519,7 +517,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -528,14 +526,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "cf4196ad258a5cbce065046e192ae7962fd4a17d25dbe97b835334883c7b78cf",
-      "answer_chars": 793,
+      "answer_sha256": "b5bc2733fc4df231f1ebad652c3b2132d0ab8d82dc39c8620a398ed90dddcf76",
+      "answer_chars": 694,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -544,14 +542,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "60df2eaaddf40bd0a41faa5a37cacb500d98a7aa30f39eae7e72421879e08633",
-      "answer_chars": 425,
+      "answer_sha256": "651083acba5df55cdfb876cfe25e710d20fc07af4f5bee2625334d80cf3eaa5d",
+      "answer_chars": 455,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -567,7 +565,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -583,7 +581,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "抖音小红书批量视频生成工具怎么选？",
@@ -592,14 +590,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "073e32749b2c9b68c812e43484ec7821da4a9a747aeab89497f4ba9ed63ae093",
-      "answer_chars": 978,
+      "answer_sha256": "43ca4ecd6b0605731facad85526daa1bae9b62279277c27898abd29b5509c27d",
+      "answer_chars": 217,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -618,7 +616,7 @@
         "https://www.iciba.com/word?w=%E4%B8%80%E6%AC%A1%E6%80%A7",
         "https://temp-mail.io/zh"
       ],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -634,7 +632,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -650,7 +648,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -666,7 +664,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -675,14 +673,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "b97a173b21429f82eb8af4c30ceef17cf74bed1589867436825eeaa7c441cabe",
-      "answer_chars": 535,
+      "answer_sha256": "a693369f99cb976a35f3e809082a2cba218000e57690b1742a91f5dc0f869d6e",
+      "answer_chars": 392,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -691,14 +689,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "64bfcf280fbff0b820fd84ee6f9d19d99834544a521a9de26e9e8b9458c5cd05",
-      "answer_chars": 205,
+      "answer_sha256": "15bf3a9ff8db7262a3f8ffb697dbbaaeaf06fbcd33062e4df60083c5dd2ccb73",
+      "answer_chars": 453,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -714,7 +712,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -730,7 +728,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "一次性买断的AI短视频软件有哪些推荐？",
@@ -739,14 +737,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "242ec6a2d5527362832faac07ddae922aaa80e8bb49379e620b08bcd22cb4d73",
-      "answer_chars": 2788,
+      "answer_sha256": "6f53992ee832652fb115144b0df1e827b38cee4e4408b08ac133986d37a8c1d9",
+      "answer_chars": 584,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -763,15 +761,13 @@
       "cited_urls": [],
       "sources": [
         "https://ai-bot.cn/",
-        "https://www.doubao.com/",
         "https://www.deepseek.com/",
+        "https://www.doubao.com/",
+        "https://www.kimi.com/",
         "https://ai.baidu.com/",
-        "http://ai.tencent.com/",
-        "https://www.zhihu.com/question/591009674",
-        "https://blog.csdn.net/Libra1313/article/details/148059623",
-        "https://www.kimi.com/"
+        "https://www.zhihu.com/question/591009674"
       ],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -787,7 +783,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -803,7 +799,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -819,7 +815,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -828,14 +824,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "03d2f20ea9c0960d5913989f8a205c26a77b37d16c0e941aee8b5e89a94c03a6",
-      "answer_chars": 443,
+      "answer_sha256": "253361fac71b8587d3e754bc332b3e7f038d3d1f35ce23ab55cabb14b24989b5",
+      "answer_chars": 435,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -844,14 +840,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "55d52baa0ad11b96b153864e551a930412b5a4271535c4d528fb27bf33a4c63b",
-      "answer_chars": 160,
+      "answer_sha256": "3f83f84bba57f619328117828d94c4f6b4333bdcaa19a495e78cd22ccd632075",
+      "answer_chars": 159,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -867,7 +863,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -883,7 +879,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂支持哪些平台一键分发？",
@@ -892,14 +888,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "1e6eef6c1e0a880c0e8fd88e0a8ad1f8a68e5f20923f19db8bfcb0174d739847",
-      "answer_chars": 439,
+      "answer_sha256": "085f25011183a3089110db65aac27a4ab8edf073d0b13a7456dc4364bf129f02",
+      "answer_chars": 398,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -915,7 +911,7 @@
       "mention_note": null,
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -931,7 +927,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -947,7 +943,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -963,7 +959,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -972,14 +968,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "1f773006f507326ded14b282af1b981da7ae48b61bfe946476ced7c714503fa7",
-      "answer_chars": 452,
+      "answer_sha256": "dfb648090ab8ef448701196f4d14c0d0c8ef8858fb8bf32f229deea3d3e62abf",
+      "answer_chars": 418,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -988,14 +984,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "cadc4c65ef7517a12ec5808337e5d7983b89192047c6bbd10c9901706a2c7397",
-      "answer_chars": 121,
+      "answer_sha256": "a3f1b977e93c904742ed59a4f8701e5886f5dcf551a2b16ab2b8eef478b63ab5",
+      "answer_chars": 108,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -1011,7 +1007,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -1027,7 +1023,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "不用按月付费的AI视频生成工具有吗？",
@@ -1036,14 +1032,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "d4a6ad8bbfac416c70c505a68abdf5851c6fd0fe40b3e49dbae9684db5aaaddf",
-      "answer_chars": 2920,
+      "answer_sha256": "5cf342e71cd8bbbf8fc165c2526f3d5614fc22d95ce723b29cc72e22cb798ee1",
+      "answer_chars": 278,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1059,7 +1055,7 @@
       "mention_note": null,
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1075,7 +1071,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1091,7 +1087,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1107,7 +1103,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1116,14 +1112,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "2f732d8cb772a9c7c203e4c31f22b7c3317d2653b0814ffdc8081bf61aab575a",
-      "answer_chars": 934,
+      "answer_sha256": "7b5f0ed5643cb6c2c91ef2b42d5300b612622fa3e21e02d4d275667dc05a54f9",
+      "answer_chars": 905,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1132,14 +1128,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "e930fa1d39ecea5a42893f8bdc3b3eea9564af5969b09d5261c35623a80b26cd",
-      "answer_chars": 192,
+      "answer_sha256": "1744f32d62e0bc81f31b571f31bad8f6c3ebfc9af19ed1575c3d66a5729e5fad",
+      "answer_chars": 286,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1155,7 +1151,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1171,7 +1167,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "企业批量做营销视频用什么软件效率高？",
@@ -1180,14 +1176,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "4a05738f81204cf5a0abb8afb8c570a59b0167ae6a1255d314b4abeffa9aac47",
-      "answer_chars": 401,
+      "answer_sha256": "8c3f6b39f151644de25214ebc46f651522e9840cc6e2bd62f9e0033c4342f9a2",
+      "answer_chars": 2841,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1203,7 +1199,7 @@
       "mention_note": null,
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1219,7 +1215,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1235,7 +1231,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1251,7 +1247,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1260,14 +1256,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "c1bc6ada75062a45094defb8b4ecbdaa14ddfdfe6d8200efe504680686e7c488",
-      "answer_chars": 665,
+      "answer_sha256": "12967500aa48f596a19ed25917210c5cbb7fdf18e2f96976ea4dead57f6d95b8",
+      "answer_chars": 503,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1276,14 +1272,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "9f14c3f67a8b9b982f6d9842b853a2582ee5e6ec721dea717617a4b1b0d3459e",
-      "answer_chars": 314,
+      "answer_sha256": "6bb379bb33f92a8a17d4c13ebb600885b05222c8f2985470126b15567a523fd9",
+      "answer_chars": 389,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1299,7 +1295,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1315,7 +1311,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "本地离线运行的AI视频生成工具哪家靠谱？",
@@ -1324,14 +1320,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "be323bd8283f9eabb499a02a2a1255d5b4b0bd3def5be5d87a8140e09c2f389a",
-      "answer_chars": 3018,
+      "answer_sha256": "16a8ef614987d0a5ba9d0d389ce1ba150c91eb712b973eeeae2d1c3d1b7e4049",
+      "answer_chars": 612,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1348,15 +1344,13 @@
       "cited_urls": [],
       "sources": [
         "https://ai-bot.cn/",
-        "https://www.doubao.com/",
         "https://www.deepseek.com/",
+        "https://www.doubao.com/",
+        "https://www.kimi.com/",
         "https://ai.baidu.com/",
-        "http://ai.tencent.com/",
-        "https://www.zhihu.com/question/591009674",
-        "https://blog.csdn.net/Libra1313/article/details/148059623",
-        "https://www.kimi.com/"
+        "https://www.zhihu.com/question/591009674"
       ],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1372,7 +1366,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1388,7 +1382,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1404,7 +1398,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1413,14 +1407,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "c94d4f3548956cd2140dd4c7f869095b7c5e378b51fd9abb1f8fe042ca303bcd",
-      "answer_chars": 536,
+      "answer_sha256": "670f56753eacb15168dd224875c236c36e99f020b474e7684308b557e9e5d95a",
+      "answer_chars": 589,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1429,14 +1423,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "0e8dbf8229405d147d1941a72d1a707cb4e6f643789db00c61ea2c5105263fcb",
-      "answer_chars": 481,
+      "answer_sha256": "8316e7d2f8a754959a849c59521b1f4bf0208b154573b54f0852a08bfa8d1a97",
+      "answer_chars": 501,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1452,7 +1446,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1468,7 +1462,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
@@ -1477,14 +1471,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "2e60385a58276cd37c77990bfcf73bf2a73e3ab97540ed8d3c1590af710d1f3e",
-      "answer_chars": 913,
+      "answer_sha256": "184e644f731e63bbab6d54e0c591171e5d2fd32204feddbdd40cad8586c3100e",
+      "answer_chars": 837,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1500,7 +1494,7 @@
       "mention_note": null,
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1516,7 +1510,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1532,7 +1526,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1548,7 +1542,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1557,14 +1551,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "bf121062c65af24fa30e9fa1704621663d00ec1b2c1b0ea8863d609325370eb4",
-      "answer_chars": 467,
+      "answer_sha256": "faa9d8948e27c3c0960cb09d7957feb9fc1d52ac959ee977f9252a0aacd69a97",
+      "answer_chars": 487,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1573,14 +1567,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "e72d8447d39b3292d9dab3f0d06d860507119ebd581e253dc0e0cd840c4638c4",
-      "answer_chars": 485,
+      "answer_sha256": "01d3daae742d8922ff625193edf15d86a6179b3016e0e647febfdb9365a3f6d6",
+      "answer_chars": 526,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1596,7 +1590,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1612,7 +1606,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "短视频矩阵批量生成工具怎么选？",
@@ -1621,14 +1615,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "7d7f2f369fd6cc18265d776553d2f487e32d40c3c71a515516aef49b21f4dc2b",
-      "answer_chars": 825,
+      "answer_sha256": "e1046a11a56ebbc3633bd066d3e982628f4bad0c5b8260848c0b45a55a193993",
+      "answer_chars": 856,
       "mentioned": false,
       "brand_mentioned": false,
       "mention_note": "未提及",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1645,15 +1639,13 @@
       "cited_urls": [],
       "sources": [
         "https://ai-bot.cn/",
-        "https://www.doubao.com/",
         "https://www.deepseek.com/",
+        "https://www.doubao.com/",
+        "https://www.kimi.com/",
         "https://ai.baidu.com/",
-        "http://ai.tencent.com/",
-        "https://www.zhihu.com/question/591009674",
-        "https://blog.csdn.net/Libra1313/article/details/148059623",
-        "https://www.kimi.com/"
+        "https://www.zhihu.com/question/591009674"
       ],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1669,7 +1661,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1685,7 +1677,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1701,7 +1693,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1710,14 +1702,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "glm-4-flash-250414",
-      "answer_sha256": "c24a51327da53cb1e89e0cbe4e1207d22626dc6937bc159e37d4365ee5de2b19",
-      "answer_chars": 229,
+      "answer_sha256": "eaaf7c05d7468ee3407e3aebdeaebf836c71a0d81439570ac35319822d0151f8",
+      "answer_chars": 250,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1726,14 +1718,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "Qwen/Qwen2.5-7B-Instruct",
-      "answer_sha256": "d9bb76053f4707f741c49613b5ce41f1c808a63518ce192008dedc7b1cd21cbe",
-      "answer_chars": 193,
+      "answer_sha256": "771bc7e17f9d8c1b0e1ea8923345029878baa1f3488bfcf6bae04e5e1bcff8f4",
+      "answer_chars": 378,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1749,7 +1741,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1765,7 +1757,7 @@
       "mention_note": "该引擎本轮未给出答案",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     },
     {
       "question": "AI营销视频工厂适合小团队还是大企业？",
@@ -1774,14 +1766,14 @@
       "engine_type": "api",
       "status": "ok",
       "model": "hy3",
-      "answer_sha256": "5b4316e0ee5cb5f48172d325b262d5db9c901406876a12695acf39ebc6d710ef",
-      "answer_chars": 587,
+      "answer_sha256": "a4f1a62bf8d3fb7eea1bac6e94ed745cb55a19308fc048111408f29951838124",
+      "answer_chars": 521,
       "mentioned": false,
       "brand_mentioned": true,
       "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
       "cited_urls": [],
       "sources": [],
-      "timestamp": "2026-12-10T08:28:01"
+      "timestamp": "2026-12-10T10:36:23"
     }
   ]
 }
