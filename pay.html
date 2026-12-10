@@ -1,0 +1,153 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在线下单 · AI营销视频工厂 / GEO自动化引擎</title>
+<meta name="description" content="选档位、生成订单号、扫码付款，三步完成下单。价格与 pricing.html 一致，付款后 24 小时内发授权码。">
+<meta name="robots" content="noindex,follow">
+<style>
+:root{--brand:#2f5fe0;--ink:#1f2430;--sub:#697386;--line:#e3e6ec}
+*{box-sizing:border-box}
+body{font:15px/1.75 -apple-system,"Microsoft YaHei",sans-serif;max-width:880px;margin:0 auto;padding:26px 20px 60px;color:var(--ink);background:#fff}
+h1{font-size:24px;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 4px}
+h2{font-size:17px;border-left:3px solid var(--brand);padding-left:10px;margin:28px 0 10px}
+.badge{display:inline-block;background:#eaf0ff;color:#25499b;border-radius:999px;padding:3px 12px;font-size:12.5px;margin:10px 0 0}
+label.row{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer;background:#fff}
+label.row:hover{border-color:#c9d8ff;background:#fafcff}
+label.row input{margin-top:5px}
+.rowmain{flex:1}
+.rowmain b{color:#111827}
+.p{font-weight:700;color:var(--brand);white-space:nowrap}
+.d{font-size:12.5px;color:var(--sub)}
+.box{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;font-size:13.5px;color:#3d4660}
+.box b{color:#111827}
+.note{font-size:13px;color:var(--sub);margin:8px 0 0}
+.sum{font-size:16px;margin:6px 0}
+.sum b{color:#c0392b;font-size:20px}
+.oid{font-family:ui-monospace,Consolas,monospace;background:#fff;border:1px dashed #b9c8ee;border-radius:8px;padding:2px 8px;color:#25499b;font-weight:700;letter-spacing:.5px}
+.qr{width:230px;height:230px;border:1px solid #d7e0f5;border-radius:10px;background:#fff;padding:6px;display:block;margin:10px 0}
+.qrwx{width:132px;height:132px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+button{font:inherit;border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;padding:9px 16px;cursor:pointer}
+button.ghost{background:#fff;color:var(--brand)}
+button:active{transform:translateY(1px)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.ok{color:#137a3f;font-size:13px;margin-left:6px}
+ol{margin:8px 0 0;padding-left:22px}
+ol li{margin:4px 0}
+.foot{margin-top:34px;border-top:1px solid var(--line);padding-top:14px;font-size:12.5px;color:var(--sub)}
+a{color:var(--brand)}
+@media(max-width:640px){body{padding:18px 14px 48px}.qr{width:200px;height:200px}}
+</style>
+</head><body>
+
+<h1>在线下单</h1>
+<p class="lead">选档位 → 生成订单号 → 扫码付款 → 把订单号发给我。到账后 24 小时内发授权码。</p>
+<span class="badge">价格与 <a href="./pricing.html">pricing.html</a> 完全一致，标注为准</span>
+
+<h2>第 1 步 · 选产品与档位</h2>
+<div id="plans"></div>
+
+<h2>第 2 步 · 这笔单子的信息</h2>
+<div class="box">
+<div class="sum">应付金额：<b id="amount">—</b></div>
+<div style="margin-top:6px">转账备注请填：<span class="oid" id="oid">—</span> <span class="d">（点下面按钮可刷新一个）</span></div>
+<div class="d" style="margin-top:6px">这个号只是转账备注用的凭证号，方便我核对到账；正式订单以我回复的确认单为准。</div>
+</div>
+
+<h2>第 3 步 · 扫码付款</h2>
+<p class="note">微信扫下面这张收款码，金额按上面填，备注里带上订单号。</p>
+<img class="qr" src="./images/pay-qr.png" alt="微信收款码" width="230" height="230">
+
+<div class="btns">
+<button id="copy">复制下单信息</button>
+<button class="ghost" id="newid">换一个订单号</button>
+<a href="mailto:48118210@qq.com?subject=%E3%80%90%E4%B8%8B%E5%8D%95%E3%80%91" id="mail">用邮箱发给我</a>
+<span class="ok" id="tip"></span>
+</div>
+
+<div class="box">
+<b>付款后请把这三样发给我</b>（微信或邮箱都行，微信更快）：
+<ol>
+<li>订单号（例如 <span class="oid" id="oid2">—</span>）</li>
+<li>付款截图</li>
+<li>主体名称（个人或公司）、是否需要发票；买断档另需机器码</li>
+</ol>
+加微信请备注「购买 + 产品名」，我优先回：<br>
+<img class="qrwx" src="./images/wechat-qr.png" alt="微信二维码" width="132" height="132"><br>
+邮箱 <a href="mailto:48118210@qq.com">48118210@qq.com</a>（标题写【下单】）· 公众号「人工智能大厂」留言
+</div>
+
+<div class="box">
+<b>说清楚三件事：</b>这个价含什么、不含什么、不承诺什么。<br>
+不含：培训、代运营、素材拍摄、发票税点另计（以确认单为准）。<br>
+不承诺：上 AI 首页、固定排名、必然被引用、询盘量、爆单涨粉。<br>
+已激活的授权码不支持退款；未激活可先试用 10 条。
+</div>
+
+<div class="foot">
+本页为纯静态页，不做在线支付、不自动扣费：扫码转账后由人工核对到账并发码，价格、条款、收款截图都留痕可查。<br>
+价格口径唯一来源：<a href="./pricing.html">pricing.html</a> ｜ 产品主页：<a href="./">zhf99.github.io</a>
+</div>
+
+<script>
+var PLANS = [
+  {id:"video-m", pid:"video", name:"AI营销视频工厂 · 月付", price:59,  desc:"开通即不限条数、六平台分发、数字人、声音克隆"},
+  {id:"video-b1",pid:"video", name:"AI营销视频工厂 · 买断 单机", price:1999, desc:"永久授权、机器码绑定、不续费"},
+  {id:"video-b2",pid:"video", name:"AI营销视频工厂 · 买断 双机", price:3599, desc:"两台永久授权"},
+  {id:"video-b5",pid:"video", name:"AI营销视频工厂 · 买断 工作室", price:7999, desc:"五台永久授权，适合代运营、多门店"},
+  {id:"geo-d0", pid:"geo", name:"GEO自动化引擎 · 首轮诊断", price:0, desc:"限 1 品牌 / 12 条问句 / 1 次，免费"},
+  {id:"geo-t1", pid:"geo", name:"GEO自动化引擎 · 单次复测", price:299, desc:"同口径复测"},
+  {id:"geo-m",  pid:"geo", name:"GEO自动化引擎 · 月度监测", price:699, desc:"每月 2 轮共 24 条问句 + 月报 + 留档"},
+  {id:"geo-q",  pid:"geo", name:"GEO自动化引擎 · 季度监测", price:1799, desc:"按季，约 600 元/月"},
+  {id:"geo-y",  pid:"geo", name:"GEO自动化引擎 · 年度协议", price:5999, desc:"按年，约 500 元/月"},
+  {id:"geo-kit",pid:"geo", name:"GEO自动化引擎 · 结构化物料包", price:999, desc:"FAQ / JSON-LD / llms.txt 等 7 类物料"}
+];
+
+var wrap=document.getElementById("plans");
+var cur=null;
+PLANS.forEach(function(p,i){
+  var l=document.createElement("label");
+  l.className="row";
+  l.innerHTML='<input type="radio" name="plan" value="'+p.id+'">'+
+    '<span class="rowmain"><b>'+p.name+'</b> <span class="p">'+(p.price===0?"免费":"¥"+p.price.toLocaleString())+'</span><br><span class="d">'+p.desc+'</span></span>';
+  l.addEventListener("click",function(){ pick(p); });
+  wrap.appendChild(l);
+});
+
+function pad(n){return n<10?"0"+n:""+n;}
+function newOid(){
+  var d=new Date();
+  var s="DP"+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+"-";
+  var k=""; for(var i=0;i<4;i++){k+=String.fromCharCode(65+Math.floor(Math.random()*26));}
+  return s+k;
+}
+var oid=newOid();
+function showOid(){ document.getElementById("oid").textContent=oid; document.getElementById("oid2").textContent=oid; }
+showOid();
+
+function pick(p){
+  cur=p;
+  document.getElementById("amount").textContent = p.price===0 ? "0 元（免费诊断）" : "¥"+p.price.toLocaleString();
+  var subj = encodeURIComponent("【下单】"+p.name+" "+oid);
+  var body = encodeURIComponent("订单号："+oid+"\n产品档位："+p.name+"\n金额："+p.price+" 元\n主体名称：\n是否开票：\n机器码（买断填）：\n");
+  document.getElementById("mail").href="mailto:48118210@qq.com?subject="+subj+"&body="+body;
+  document.getElementById("tip").textContent="";
+}
+
+document.getElementById("newid").addEventListener("click",function(){ oid=newOid(); showOid(); if(cur) pick(cur); });
+document.getElementById("copy").addEventListener("click",function(){
+  if(!cur){ document.getElementById("tip").textContent="先选一个档位"; return; }
+  var t="下单信息\n订单号："+oid+"\n产品档位："+cur.name+"\n金额："+cur.price+" 元\n（已扫码付款，截图随后发）";
+  var done=function(){ document.getElementById("tip").textContent="已复制"; };
+  if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done,fallback); } else { fallback(); }
+  function fallback(){
+    var ta=document.createElement("textarea"); ta.value=t; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); done(); }catch(e){ document.getElementById("tip").textContent="复制失败，请手动记下订单号"; }
+    document.body.removeChild(ta);
+  }
+});
+
+var q=(location.search.match(/[?&]p=([a-z]+)/)||[])[1];
+if(q){ var first=PLANS.filter(function(p){return p.pid===q;})[0]; if(first){ pick(first); var r=wrap.querySelector('input[value="'+first.id+'"]'); if(r){r.checked=true;} } }
+</script>
+</body></html>
