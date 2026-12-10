@@ -1,8 +1,8 @@
 {
-  "name": "AI营销视频工厂 · GEO 可核验监测结果（v4 基线锚点 + 2026-12-10 首轮标准集 12 问句）",
+  "name": "AI营销视频工厂 · GEO 可核验监测结果（v4 基线锚点 + 2026-12-11 首轮标准集 12 问句）",
   "description": "2026-12-02 v4 零预算基线的公开可核验监测结果。全部数字取自真机与 data 原始快照，未作推断。",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-11",
   "inLanguage": "zh-CN",
   "creator": {
     "@type": "SoftwareApplication",
@@ -213,30 +213,40 @@
       "name": "2026-12-10 证据链（逐题逐引擎哈希与命中判定）",
       "url": "data/evidence_2026-12-10_std12.json",
       "sha256": "5fa9d894b9aa41538610f18760912f9f56cc5540d2218b7c21c7f51dd7d4a6d9"
+    },
+    {
+      "name": "2026-12-11 原始快照（AI 回答逐字留痕）",
+      "url": "data/monitor_2026-12-11_std12.json",
+      "sha256": "89c0adf722f921c499a70da9e480613a6c789462e8944deb9439e93ace48e7a7"
+    },
+    {
+      "name": "2026-12-11 证据链（逐题逐引擎哈希与命中判定）",
+      "url": "data/evidence_2026-12-11_std12.json",
+      "sha256": "80469051334758fcc6038092ce994b43d1e35891e6d0002768726527a52ee29e"
     }
   ],
   "disclaimer": "本页面仅公开已复核的 v4 真机与 data 观测数据。收录与引用由各引擎独立决定，不作承诺；基线首轮无历史可比，不对外作趋势判断。不向大模型内部写入内容，不做提示词注入、批量喂料或刷引用；公开搜索代理不计入真机分母。",
   "latestRun": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "questionSet": "std12",
     "questionSetLabel": "首轮标准集 12 问句",
     "relationship": "not_comparable",
     "relationshipNote": "问句集与基线不同：12 条 vs 3 条，按不可比处理",
     "comparisonRule": "同问句集 + 同引擎集 + 同答案数 才可比；单次差值不构成变化，连续 3 次同向才称趋势",
     "question_count": 12,
-    "answer_count": 42,
+    "answer_count": 43,
     "mention_count": 0,
-    "citation_rate": "0.0000（0/42）",
-    "round_duration_sec": 675.2,
+    "citation_rate": "0.0000（0/43）",
+    "round_duration_sec": 712.9,
     "engines_answered": {
-      "web_search": 6,
+      "web_search": 7,
       "zhipu": 12,
       "siliconflow": 12,
       "hunyuan": 12
     },
-    "runSnapshotSha256": "93d1e4c2635ac4a086861f44a9b311e130acb2885ff4cebb9b03130d4a9f77de",
+    "runSnapshotSha256": "89c0adf722f921c499a70da9e480613a6c789462e8944deb9439e93ace48e7a7",
     "runSnapshotSha256Note": "规范化 JSON（sort_keys、紧凑分隔符）哈希，与 GEO自动化引擎 verify 输出同口径",
-    "runSnapshotFileSha256": "ccb971d655631eb0983288e92393ea1e63e3348a47b5371ef3be7deaccffc4f4"
+    "runSnapshotFileSha256": "e28924ec5c9d0bf79b121ff241b0a37c55cd0d79b38be4f2976840e0f19690c4"
   },
   "runHistory": [
     {
@@ -324,6 +334,17 @@
       "round_duration_sec": 700.1,
       "relationship": "not_comparable",
       "runSnapshotSha256": "d6c1d1958b01120aec72ee266a4f56ae34c5580558d94a6aafd36e1ed0c68f9b"
+    },
+    {
+      "date": "2026-12-11",
+      "questionSet": "std12",
+      "label": "首轮标准集 12 问句首轮实测",
+      "answer_count": 43,
+      "mention_count": 0,
+      "citation_rate": "0.0000（0/43）",
+      "round_duration_sec": 712.9,
+      "relationship": "not_comparable",
+      "runSnapshotSha256": "89c0adf722f921c499a70da9e480613a6c789462e8944deb9439e93ace48e7a7"
     }
   ]
 }
