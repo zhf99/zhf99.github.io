@@ -227,16 +227,16 @@
     "answer_count": 42,
     "mention_count": 0,
     "citation_rate": "0.0000（0/42）",
-    "round_duration_sec": 700.1,
+    "round_duration_sec": 675.2,
     "engines_answered": {
       "web_search": 6,
       "zhipu": 12,
       "siliconflow": 12,
       "hunyuan": 12
     },
-    "runSnapshotSha256": "d6c1d1958b01120aec72ee266a4f56ae34c5580558d94a6aafd36e1ed0c68f9b",
+    "runSnapshotSha256": "93d1e4c2635ac4a086861f44a9b311e130acb2885ff4cebb9b03130d4a9f77de",
     "runSnapshotSha256Note": "规范化 JSON（sort_keys、紧凑分隔符）哈希，与 GEO自动化引擎 verify 输出同口径",
-    "runSnapshotFileSha256": "f0b3fad920655a0724bb5cb7c8641e6af5efd2ce13234a6c83320645006391b0"
+    "runSnapshotFileSha256": "ccb971d655631eb0983288e92393ea1e63e3348a47b5371ef3be7deaccffc4f4"
   },
   "runHistory": [
     {
