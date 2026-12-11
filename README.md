@@ -20,6 +20,19 @@ AI 短视频生成 + GEO 结构化内容 + 六平台一键分发工具。
 - **GEO自动化引擎**：同厂另一款产品，负责大模型答案监测与 GEO 闭环，与视频工厂不是同一款软件。
 - **WorkBuddy 技能市场**：提供订阅制技能服务（AI营销视频工厂 Pro / GEO答案排序引擎 Pro / 视频×GEO 闭环套装）。软件的买断式授权与技能市场的按月订阅服务费相互独立：软件授权指软件本身的使用权，技能服务费指 WorkBuddy 平台内技能的按月使用服务。
 
+## WorkBuddy 技能市场 · 已上架
+
+以下技能已在 WorkBuddy 开放平台审核通过并公开发布，认证开发者「郑海峰AI木火通明」。软件买断授权与技能按月订阅相互独立。
+
+| 资产 | 说明 | 价格 | 分享链接 |
+|---|---|---|---|
+| GEO品牌自检 | 免费自检入口：查询品牌在主流 AI 答案中的提及情况 | 免费 | https://www.workbuddy.cn/share/asset?shareCode=QcyCX3JN962XePGyWIBC29&sig=u4V0G4Ys4CgDEhvU |
+| AI营销视频工厂Pro | 批量生成带货短视频脚本包（钩子/口播/分镜/字幕/封面/CTA）与六平台发布文案 | ¥79/月 | https://www.workbuddy.cn/share/asset?shareCode=nFoW3amqe0SHgicTOkEJ6e&sig=g1vlU8QcTfsz4_6A |
+| GEO引擎Pro | 真机采集五大 AI 答案、证据链存证、日报与可抓取物料 | ¥99/月 | https://www.workbuddy.cn/share/asset?shareCode=LaYDJWJTBJaD7rag0EUJuR&sig=V6hnuY6mSIeWQYKr |
+| 视频 × GEO 闭环套装 | 视频工厂 Pro + GEO引擎 Pro 组合订阅 | ¥149/月 | https://www.workbuddy.cn/share/asset?shareCode=NtfH6FUoSnaiLBEaHtVpdU&sig=OLNIDXO8QaURP6UU |
+
+诊断/策划类专家「GEO诊断推送官」「短视频脚本策划官」已提交审核，通过后在此补充。
+
 ## 联系方式
 
 - 官网：https://zhf99.github.io
