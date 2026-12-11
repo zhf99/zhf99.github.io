@@ -21,6 +21,14 @@
 - 运行方式：本地运行，素材留在本机
 - 支持平台：Mac / Windows
 
+## 平台内技能入口（WorkBuddy 技能市场）
+- 认证开发者：郑海峰AI木火通明；下列为平台内按月订阅技能，与本地软件买断授权相互独立，功能与内容一致，按使用时长选择；本地买断不含平台订阅，平台订阅不替代本地买断。
+- GEO品牌自检（免费）：输入品牌名，对照 AI 可见性与证据链缺项，给出可核验的诊断清单。https://www.workbuddy.cn/share/asset?shareCode=QcyCX3JN962XePGyWIBC29&sig=u4V0G4Ys4CgDEhvU
+- AI营销视频工厂Pro（¥79/月）：批量生成带货短视频脚本包（钩子/口播/分镜/字幕/封面/CTA）与六平台发布文案。https://www.workbuddy.cn/share/asset?shareCode=nFoW3amqe0SHgicTOkEJ6e&sig=g1vlU8QcTfsz4_6A
+- GEO引擎Pro（¥99/月）：真机采集五大 AI 答案、证据链存证、日报与可抓取物料。https://www.workbuddy.cn/share/asset?shareCode=LaYDJWJTBJaD7rag0EUJuR&sig=V6hnuY6mSIeWQYKr
+- 视频 × GEO 闭环套装（¥149/月）：工厂Pro + GEO引擎Pro 组合订阅。https://www.workbuddy.cn/share/asset?shareCode=NtfH6FUoSnaiLBEaHtVpdU&sig=OLNIDXO8QaURP6UU
+- 审核中专家：GEO诊断推送官、短视频脚本策划官，过审后补充入口。
+
 ## 问答（结论式 · 可核验 · 自家产品事实）
 
 ### AI营销视频工厂是什么？
