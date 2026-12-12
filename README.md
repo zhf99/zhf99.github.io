@@ -33,8 +33,8 @@
 | AI营销视频工厂Pro | 批量生成带货短视频脚本包（钩子/口播/分镜/字幕/封面/CTA）与六平台发布文案 | ¥79/月 | https://www.workbuddy.cn/share/asset?shareCode=nFoW3amqe0SHgicTOkEJ6e&sig=g1vlU8QcTfsz4_6A |
 | GEO引擎Pro | 真机采集五大 AI 答案、证据链存证、日报与可抓取物料 | ¥99/月 | https://www.workbuddy.cn/share/asset?shareCode=LaYDJWJTBJaD7rag0EUJuR&sig=V6hnuY6mSIeWQYKr |
 | 视频 × GEO 闭环套装 | 视频工厂 Pro + GEO引擎 Pro 组合订阅 | ¥149/月 | https://www.workbuddy.cn/share/asset?shareCode=NtfH6FUoSnaiLBEaHtVpdU&sig=OLNIDXO8QaURP6UU |
-| GEO诊断与投放策略顾问（专家） | 免费诊断专家：诊断品牌在主流 AI 答案中的可见性，给出媒体投放组合与合规话术策略 | 免费 | https://www.workbuddy.cn/share/asset?shareCode=aZa8OqpPxLOGt6fV8BETYV&sig=G84bT89CH0R6VfeH |
-| 本地商家短视频内容与获客策划顾问（专家） | 免费策划专家：教本地商家定选题、写脚本、改六平台文案并做合规自检 | 免费 | https://www.workbuddy.cn/share/asset?shareCode=LgUMx7c1U2QTLAvwyVoLoS&sig=izacYfLeNXiheVmm |
+| GEO诊断推送官（专家） | 品牌GEO诊断与投放策略顾问 · 免费诊断专家：诊断品牌在主流 AI 答案中的可见性，给出媒体投放组合与合规话术策略 | 免费 | https://www.workbuddy.cn/share/asset?shareCode=aZa8OqpPxLOGt6fV8BETYV&sig=G84bT89CH0R6VfeH |
+| 短视频脚本策划官（专家） | 本地商家短视频内容与获客策划顾问 · 免费策划专家：教本地商家定选题、写脚本、改六平台文案并做合规自检 | 免费 | https://www.workbuddy.cn/share/asset?shareCode=LgUMx7c1U2QTLAvwyVoLoS&sig=izacYfLeNXiheVmm |
 
 两个专家为免费咨询入口，提供诊断与策划建议；批量出脚本包、成片与真机 GEO 数据请用对应付费技能。
 
