@@ -2,11 +2,11 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-     "@type": "Organization",
-     "name": "海峰内容工作室",
-     "alternateName": "Haifeng Content Studio",
-     "url": "https://zhf99.github.io/",
-     "email": "48118210@qq.com"
+      "@type": "Organization",
+      "name": "海峰内容工作室",
+      "alternateName": "Haifeng Content Studio",
+      "url": "https://zhf99.github.io/",
+      "email": "48118210@qq.com"
     },
     {
       "@type": "SoftwareApplication",
@@ -21,7 +21,13 @@
       "operatingSystem": "Mac, Windows",
       "offers": {
         "@type": "Offer",
-        "price": "1999", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "59", "price": "1999", "priceCurrency": "CNY"},
+        "price": "1999",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": "59",
+          "price": "1999",
+          "priceCurrency": "CNY"
+        },
         "priceCurrency": "CNY"
       }
     },
@@ -39,8 +45,15 @@
       "url": "https://4mk2npru4qdpp.doubao.link/app/app_17kt2ugy0rx?use_xbridge3=true&loader_name=forest&need_sec_link=1&sec_link_scene=im&theme=light",
       "operatingSystem": "iOS, Android, Web",
       "isAccessibleForFree": true,
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
-      "provider": {"@type": "Organization", "name": "海峰内容工作室"}
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "海峰内容工作室"
+      }
     },
     {
       "@type": "FAQPage",
@@ -189,14 +202,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "矩阵的关键是「一条素材变多条」和「多账号分发」两件事。先确认批量上限（一次能出多少条）、再去重逻辑（同素材能否生成不重复的版本）、最后看分发方式。AI营销视频工厂支持上传 5-20 张实拍素材、一次生成 1-30 条竖屏视频，并原生分发到抖音、小红书、视频号、微博、头条、快手六个平台。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "发布前合规体检是什么？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "海峰内容工作室提供的免费自查工具：勾选这条视频打算发布的平台，上传视频或粘贴文案，30 秒给出各平台发布前的机器初筛结论——广告法禁用词与功效承诺、平台导流规则（留微信或手机号、诱导加微）、商业推广报备、画幅与时长适配，并给出每条问题的规则依据与改法。覆盖抖音、快手、小红书、视频号、微博、今日头条等主流平台。视频在手机本地读取、不上传服务器，完全免费。依据公开的平台社区规范与广告法条文做初筛，不替代平台人工审核，不保证发布后一定有流量。"
           }
         }
       ]
