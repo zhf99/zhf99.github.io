@@ -18,6 +18,17 @@
       "inLanguage": "zh-CN"
     },
     {
+      "@type": "SoftwareApplication",
+      "name": "发布前合规体检",
+      "applicationCategory": "BusinessApplication",
+      "description": "海峰内容工作室提供的免费自查工具：勾选这条视频打算发布的平台，上传视频或粘贴文案，30 秒给出各平台发布前的机器初筛结论——广告法禁用词与功效承诺、平台导流规则（留微信或手机号、诱导加微）、商业推广报备、画幅与时长适配，并给出每条问题的规则依据与改法。覆盖抖音、快手、小红书、视频号、微博、今日头条等主流平台。视频在手机本地读取、不上传服务器，完全免费。依据公开的平台社区规范与广告法条文做初筛，不替代平台人工审核，不保证发布后一定有流量。",
+      "url": "https://4mk2npru4qdpp.doubao.link/app/app_17kt2ugy0rx?use_xbridge3=true&loader_name=forest&need_sec_link=1&sec_link_scene=im&theme=light",
+      "operatingSystem": "iOS, Android, Web",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+      "provider": {"@type": "Organization", "name": "海峰内容工作室"}
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
@@ -82,6 +93,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "SEO 争夺网页排名，用户翻多条结果自己挑；GEO 争夺 AI 生成答案里的引用权，用户直接问 AI、看一个答案。GEO 靠结构化定义、FAQ、对比表和可核验事实被 AI 引用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "发布前合规体检是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "海峰内容工作室提供的免费自查工具：勾选这条视频打算发布的平台，上传视频或粘贴文案，30 秒给出各平台发布前的机器初筛结论——广告法禁用词与功效承诺、平台导流规则（留微信或手机号、诱导加微）、商业推广报备、画幅与时长适配，并给出每条问题的规则依据与改法。覆盖抖音、快手、小红书、视频号、微博、今日头条等主流平台。视频在手机本地读取、不上传服务器，完全免费。依据公开的平台社区规范与广告法条文做初筛，不替代平台人工审核，不保证发布后一定有流量。"
           }
         }
       ]
