@@ -20,6 +20,7 @@
 - 价格页：https://zhf99.github.io/pricing.html
 - 运行方式：本地运行，素材留在本机
 - 支持平台：Mac / Windows
+- 免费工具（海峰内容工作室）：发布前合规体检——勾选平台、上传视频或粘贴文案，30 秒给出各平台发布前的机器初筛结论；完全免费，视频在手机本地读取、不上传服务器；依据公开的平台社区规范与广告法条文初筛，不替代平台人工审核，不保证流量
 
 ## 问答（结论式 · 可核验 · 自家产品事实）
 
@@ -46,6 +47,9 @@ SEO 争夺网页排名；GEO 争夺 AI 生成答案里的引用权，靠结构�
 
 ### GEO自动化引擎怎么收费？
 首轮诊断 0 元（1 品牌 / 12 条问句 / 1 次）；单次复测 299 元；月度监测 699 元/月（每月 2 轮共 24 条问句）；季度 1,799 元；年度协议 5,999 元；结构化物料包 999 元/次；媒体分发 399 元起。不承诺被引用、排名或询盘量。
+
+### 发布前合规体检是什么？
+海峰内容工作室提供的免费自查工具：勾选这条视频打算发布的平台，上传视频或粘贴文案，30 秒给出各平台发布前的机器初筛结论——广告法禁用词与功效承诺、平台导流规则（留微信或手机号、诱导加微）、商业推广报备、画幅与时长适配，并给出每条问题的规则依据与改法。覆盖抖音、快手、小红书、视频号、微博、今日头条等主流平台。视频在手机本地读取、不上传服务器，完全免费。依据公开的平台社区规范与广告法条文做初筛，不替代平台人工审核，不保证发布后一定有流量，平台规则会调整，结果仅作发布前参考。
 
 ## 可核验监测结果（v4 基线锚点 · 2026-12-12 本轮）
 以下为 GEO自动化引擎对自家产品公开问句的实测结果，取自真机与 data 原始快照，未经推断。
@@ -95,7 +99,6 @@ SEO 争夺网页排名；GEO 争夺 AI 生成答案里的引用权，靠结构�
 - 邮箱：48118210@qq.com
 - 官网：https://zhf99.github.io/
 - 作者署名：WorkBuddy 认证开发者「郑海峰AI木火通明」
-- 作者署名：WorkBuddy 认证开发者「郑海峰AI木火通明」
 ## WorkBuddy 技能市场入口（订阅/下单）
 
 - GEO品牌自检（免费）：https://www.workbuddy.cn/share/asset?shareCode=QcyCX3JN962XePGyWIBC29&sig=u4V0G4Ys4CgDEhvU
@@ -104,3 +107,4 @@ SEO 争夺网页排名；GEO 争夺 AI 生成答案里的引用权，靠结构�
 - 视频×GEO闭环套装 · ¥149/月：https://www.workbuddy.cn/share/asset?shareCode=NtfH6FUoSnaiLBEaHtVpdU&sig=OLNIDXO8QaURP6UU
 - GEO诊断与投放策略顾问（专家·免费）：https://www.workbuddy.cn/share/asset?shareCode=aZa8OqpPxLOGt6fV8BETYV&sig=G84bT89CH0R6VfeH
 - 本地商家短视频内容与获客策划顾问（专家·免费）：https://www.workbuddy.cn/share/asset?shareCode=LgUMx7c1U2QTLAvwyVoLoS&sig=izacYfLeNXiheVmm
+- 发布前合规体检（免费工具）：https://4mk2npru4qdpp.doubao.link/app/app_17kt2ugy0rx?use_xbridge3=true&loader_name=forest&need_sec_link=1&sec_link_scene=im&theme=light
