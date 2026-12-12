@@ -2,6 +2,13 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+     "@type": "Organization",
+     "name": "海峰内容工作室",
+     "alternateName": "Haifeng Content Studio",
+     "url": "https://zhf99.github.io/",
+     "email": "48118210@qq.com"
+    },
+    {
       "@type": "SoftwareApplication",
       "name": "AI营销视频工厂",
       "alternateName": [
