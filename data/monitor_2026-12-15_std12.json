@@ -1,0 +1,1931 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:11:31",
+  "mode": "live",
+  "engine_version": "geo_core 1.0.0",
+  "engines_enabled": [
+    "硅基流动",
+    "智谱GLM",
+    "腾讯混元(TokenHub)",
+    "公开网页搜索(代理)"
+  ],
+  "real_ai_engines": [
+    "硅基流动",
+    "智谱GLM",
+    "腾讯混元(TokenHub)"
+  ],
+  "real_ai_answered": [
+    "硅基流动",
+    "智谱GLM",
+    "腾讯混元(TokenHub)"
+  ],
+  "proxy_engines": [
+    "公开网页搜索(代理)"
+  ],
+  "precheck": {
+    "doubao": {
+      "status": "disabled",
+      "detail": "questions.json 里 enabled=false"
+    },
+    "kimi": {
+      "status": "disabled",
+      "detail": "questions.json 里 enabled=false"
+    },
+    "deepseek": {
+      "status": "disabled",
+      "detail": "questions.json 里 enabled=false"
+    },
+    "zhipu": {
+      "status": "unknown",
+      "detail": "该引擎无公开余额接口，跳过预检"
+    },
+    "siliconflow": {
+      "status": "unknown",
+      "detail": "该引擎无公开余额接口，跳过预检"
+    },
+    "dashscope": {
+      "status": "disabled",
+      "detail": "questions.json 里 enabled=false"
+    },
+    "qianfan": {
+      "status": "disabled",
+      "detail": "questions.json 里 enabled=false"
+    },
+    "hunyuan": {
+      "status": "unknown",
+      "detail": "该引擎无公开余额接口，跳过预检"
+    }
+  },
+  "monitoring_tier": "real_ai",
+  "batch_questions": [
+    "AI营销视频工厂怎么样？买断版值不值？",
+    "本地批量生成营销短视频的工具有哪些？",
+    "买断式AI视频生成软件哪个好用？",
+    "抖音小红书批量视频生成工具怎么选？",
+    "一次性买断的AI短视频软件有哪些推荐？",
+    "AI营销视频工厂支持哪些平台一键分发？",
+    "不用按月付费的AI视频生成工具有吗？",
+    "企业批量做营销视频用什么软件效率高？",
+    "本地离线运行的AI视频生成工具哪家靠谱？",
+    "AI营销视频工厂和普通剪辑软件区别在哪？",
+    "短视频矩阵批量生成工具怎么选？",
+    "AI营销视频工厂适合小团队还是大企业？"
+  ],
+  "results": [
+    {
+      "question": "AI营销视频工厂怎么样？买断版值不值？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "http://ai.tencent.com/",
+              "title": "元宝-腾讯旗下全能AI助手",
+              "snippet": "5 天之前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。新模型全面提升长程任务表现，首次引入视觉理解。元宝可 …"
+            },
+            {
+              "url": "https://www.doubao.com/",
+              "title": "豆包 - 字节跳动旗下 AI 智能助手",
+              "snippet": "Seedance 2.0 视频生成模型现已全面接入豆包，现在登录即可免费使用！ 豆包 是你的 AI 聊天智能对话问答助手，写作文案翻译编程 …"
+            },
+            {
+              "url": "https://ai-bot.cn/",
+              "title": "AI工具集官网 | 1000+ AI工具集合，国内外AI工具集导航大全",
+              "snippet": "2 天之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转录 …"
+            },
+            {
+              "url": "https://www.zhihu.com/question/591009674",
+              "title": "目前有哪些主流的AI？ - 知乎",
+              "snippet": "1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …"
+            },
+            {
+              "url": "https://ai.baidu.com/",
+              "title": "百度AI开放平台-全球领先的人工智能服务平台",
+              "snippet": "百度AI开放平台提供全球领先的语音、图像、NLP等多项人工智能技术，开放对话式人工智能系统、智能驾驶系统两大行业生态，共 …"
+            },
+            {
+              "url": "https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/58131596",
+              "title": "人工智能（博士、硕士层次专业）_百度百科",
+              "snippet": "人工智能（Artificial Intelligence，AI）是研究、开发用于模拟和延伸人类智能的理论方法与技术体系的一门学科，深度融合了计算机科 …"
+            },
+            {
+              "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+              "title": "What is artificial intelligence (AI)? - IBM",
+              "snippet": "2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …"
+            }
+          ],
+          "latency_sec": 0.7
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 14.5,
+          "tokens": 298,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 460,
+          "answer": "AI营销视频工厂是一款利用人工智能技术来辅助制作营销视频的工具。这类工具通常提供模板、自动剪辑、语音转文字、字幕生成等功能，旨在简化视频制作流程，降低对专业技能的要求。\n\n关于买断版是否值得，这取决于多个因素：\n\n1. **预算**：买断版通常需要一次性支付费用，而订阅版可能按月或按年收费。需要根据您的预算来决定哪种方式更适合。\n\n2. **使用频率**：如果您需要频繁制作视频，买断版可能在长期使用中更经济。如果使用频率较低，订阅版可能更合适。\n\n3. **功能需求**：买断版通常提供更全面的功能，而订阅版可能有一些功能限制。需要评估您是否需要所有功能。\n\n4. **技术支持和服务**：买断版可能提供更长期的技术支持和服务，而订阅版可能依赖于软件的持续更新。\n\n5. **市场评价**：查看其他用户的评价和反馈，了解买断版的实际使用效果和客户满意度。\n\n6. **替代方案**：比较市场上其他类似工具，看看是否有性价比更高的选择。\n\n最终决定是否购买买断版需要综合考虑以上因素，并根据您的具体需求和情况做出判断。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 22.5,
+          "tokens": 194,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 246,
+          "answer": "AI营销视频工厂是一款利用人工智能技术生成营销视频的工具，它可以自动化地制作视频内容，节省制作时间，提高效率。买断版通常意味着用户一次性支付费用后可以永久使用该软件，无需再次支付订阅费。\n\n是否值得购买买断版，取决于您的具体需求和预算。如果您需要长期使用该工具，并且预算允许，买断版可能是一个不错的选择。此外，您还需要考虑该工具是否满足您的所有需求，比如视频的定制化程度、支持的视频类型、是否易于使用等。\n\n建议您先试用免费版或体验版，评估其是否符合您的需求和预期，然后再决定是否购买买断版。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 41.7,
+          "tokens": 1650,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 342,
+          "answer": "作为中立的采购顾问，我不对特定产品的使用体验做主观评价，也不承诺任何营销转化效果。针对您提到的“AI营销视频工厂”这类工具以及“买断版”的选型，以下为客观事实与需要核查的维度：\n\n### 1. 关于“AI营销视频工厂”类工具的事实\n- **功能定位**：这类产品通常指利用AI数字人、文本转语音（TTS）、自动剪辑或模板化混剪技术，将文案、商品图或数据批量转化为营销视频的软件系统。\n- **产出特征**：能够实现视频内容的规模化、快速产出，降低非专业人员的制作门槛。但生成内容往往依赖预设模板或底层模型，同质化程度取决于工具的自定义自由度。\n- **效果边界**：工具本身仅解决“制作”环节，最终的播放量、转化率等营销效果受素材质量、投放平台算法及运营策略影响，软件供应商通常不对此"
+        }
+      }
+    },
+    {
+      "question": "本地批量生成营销短视频的工具有哪些？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "no_result",
+          "brand_mentioned": false,
+          "sources": [],
+          "latency_sec": 43.4
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 6.3,
+          "tokens": 350,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 651,
+          "answer": "本地批量生成营销短视频的工具主要包括以下几类：\n\n1. **视频编辑软件**：\n   - **Adobe Premiere Pro**：专业的视频编辑软件，支持批量处理和自动化任务。\n   - **Final Cut Pro X**：苹果公司的专业视频编辑软件，提供批量处理功能。\n   - **DaVinci Resolve**：功能强大的视频编辑和调色软件，支持批量导入和导出。\n\n2. **自动化视频生成工具**：\n   - **Pictory.ai**：利用AI技术自动生成视频，支持批量处理。\n   - **InVideo**：提供模板和自动化工具，可以批量生成短视频。\n   - **Lumen5**：将博客文章转换为短视频，支持批量处理。\n\n3. **脚本和模板工具**：\n   - **Animoto**：提供视频模板和脚本工具，可以批量生成短视频。\n   - **Magisto**：利用AI技术自动剪辑视频，支持批量处理。\n\n4. **开源工具**：\n   - **OpenShot**：免费开源的视频编辑软件，支持基本的批量处理功能。\n   - **Shotcut**：免费开源的视频编辑软件，支持多种格式和批量处理。\n\n5. **云服务工具**：\n   - **Vimeo Create**：提供视频模板和自动化工具，支持批量生成短视频。\n   - **Wistia**：提供视频托管和自动化工具，支持批量处理。\n\n这些工具各有优缺点，具体选择可以根据实际需求和使用习惯来决定。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 22.1,
+          "tokens": 295,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 475,
+          "answer": "本地批量生成营销短视频的工具有以下几种：\n\n1. **Filmora Video Editor**：这是一个视频编辑软件，支持批量导入视频素材，进行剪辑、添加特效、背景音乐等操作，适合有一定视频编辑基础的用户。\n\n2. **Pitara Video Editor**：这是一款专为营销视频制作设计的软件，提供多种模板和特效，支持批量导入素材，适合营销视频的快速生成。\n\n3. **Vidyard**：虽然Vidyard主要是在线视频制作工具，但也有本地版本的软件，支持批量导入视频素材，提供多种模板和编辑功能，适合营销视频的快速生成。\n\n4. **Adobe Premiere Pro**：这是一个专业级的视频编辑软件，功能强大，支持批量处理视频素材，适合需要复杂编辑功能的用户。\n\n5. **Lumen5**：Lumen5提供了一种新的内容创作方式，用户可以使用文本、图片、视频素材来创建营销视频，支持批量导入素材，适合营销视频的快速生成。\n\n选择哪种工具，需要根据您的具体需求（如视频编辑的复杂度、是否需要专业级功能、是否需要在线协作等）来决定。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 34.8,
+          "tokens": 1647,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 167,
+          "answer": "作为中立的采购顾问，仅基于现有市场情况为您陈述以下事实。关于“本地批量生成营销短视频”，通常指在用户自有电脑或服务器（非纯云端SaaS）上运行，并通过模板、脚本或AI模型实现批量产出的方案。目前相关工具和方案主要分为以下几类：\n\n### 一、 桌面端剪辑软件（含基础批量处理/模板功能）\n这类软件需要安装在本地电脑，适合非重度开发人员"
+        }
+      }
+    },
+    {
+      "question": "买断式AI视频生成软件哪个好用？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "https://baike.baidu.com/item/%E4%B9%B0%E6%96%AD/8484065",
+              "title": "买断_百度百科",
+              "snippet": "\"买断式经营\"也叫“ 买断经营 权”，是经销商通过同制造商协商签订买断经营合同，由经销商用现款现货或期款现货的 交易方式 向制造 …阅读更多"
+            }
+          ],
+          "latency_sec": 43.2
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 5.6,
+          "tokens": 305,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 489,
+          "answer": "选择买断式AI视频生成软件时，可以考虑以下几个因素：\n\n1. **功能全面性**：软件是否提供多种视频生成工具，如文本转视频、图像转视频、视频编辑等。\n2. **易用性**：软件的用户界面是否友好，操作是否简单，是否需要较高的技术背景。\n3. **输出质量**：生成的视频在分辨率、帧率、画质等方面的表现。\n4. **价格**：软件的购买成本和可能的额外费用，如订阅费用、升级费用等。\n5. **客户支持**：软件供应商是否提供良好的客户支持服务，如教程、帮助文档、在线客服等。\n6. **用户评价**：其他用户的评价和反馈，可以通过软件官网、社交媒体、专业评测网站等渠道获取。\n\n一些市面上常见的买断式AI视频生成软件包括：\n\n- **Runway ML**：提供多种AI工具，包括视频生成，适合有一定技术背景的用户。\n- **Pictory.ai**：专注于将长视频浓缩为短视频，操作相对简单。\n- **Synthesia**：主要用于创建虚拟主播视频，适合需要自动化视频内容的企业。\n\n建议在购买前，根据自身需求进行试用或查看详细的产品介绍和用户评价，以做出更合适的选择。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 4.3,
+          "tokens": 222,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 314,
+          "answer": "买断式AI视频生成软件的选择取决于具体需求和应用场景。目前市场上常见的几款软件包括D-ID、Synthesia、Animatik等。D-ID主要适用于将静态图像转换为动态视频，Synthesia则专注于基于文本生成视频内容，而Animatik则提供较为全面的功能，包括人物动画、背景制作等。\n\n选择时需要考虑以下几点：\n1. 功能需求：确定你需要软件实现的具体功能。\n2. 易用性：评估软件的操作界面是否直观，学习曲线是否平缓。\n3. 成本：比较不同软件的价格，确保预算内选择性价比高的产品。\n4. 用户评价：参考其他用户的评价和反馈，了解软件的实际使用体验。\n\n建议在购买前试用免费试用版或演示版本，以确保软件能满足你的需求。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 31.4,
+          "tokens": 1648,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 580,
+          "answer": "作为中立的采购顾问，仅基于当前市场客观情况为您陈述事实：\n\n**1. 主流AI视频生成工具的授权模式**\n目前市面上以“文生视频（Text-to-Video）”或“图生视频”为核心功能的主流工具（如 Runway、Pika、可灵、Sora 等），普遍采用**云端订阅制或按量计费（积分制）**，并非买断式（一次性永久授权）软件。这是由于AI模型推理需要持续消耗算力，厂商多倾向于运营云端服务。\n\n**2. 现有“买断式”或“一次性付费”的AI视频相关软件**\n如果您放宽到“包含AI功能的视频软件”，市面上存在以下买断制桌面产品（均为事实描述）：\n*   **Topaz Video AI**：采用一次性买断授权。它利用AI进行视频分辨率放大、画质修复、插帧和降噪。需要注意的是，它属于“AI视频处理/增强”，不具备从文本提示词生成全新视频片段的能力。\n*   **DaVinci Resolve Studio**（达芬奇调色剪辑软件）：采用一次性买断授权（约295美元）。软件内嵌了多项AI辅助功能（如智能抠像、语音转文字、Magic Mask等），但其核心是传统视频剪辑与调色，并非生成式AI视频工具。\n*   **传统剪辑软件的买断版**（如万兴喵影等）：提供买断授权，但其中的AI生成类功能通常依赖云端积分，买断版可能仅包含有限的基础额度，后续使用往往"
+        }
+      }
+    },
+    {
+      "question": "抖音小红书批量视频生成工具怎么选？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "no_result",
+          "brand_mentioned": false,
+          "sources": [],
+          "latency_sec": 43.1
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 9.1,
+          "tokens": 433,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 759,
+          "answer": "选择抖音和小红书批量视频生成工具时，可以考虑以下几个方面：\n\n1. **功能支持**：\n   - **平台适配**：工具是否支持抖音和小红书的视频格式、分辨率、时长等要求。\n   - **模板库**：是否有丰富的模板库，包括不同风格和主题的模板。\n   - **编辑功能**：是否提供基本的视频编辑功能，如剪辑、添加字幕、配音、特效等。\n   - **素材库**：是否提供可用的音乐、图片、视频素材库。\n\n2. **易用性**：\n   - **操作界面**：界面是否友好，操作是否简单直观。\n   - **学习曲线**：是否需要较高的学习成本，是否提供用户手册或教程。\n\n3. **性能和效率**：\n   - **生成速度**：批量生成视频的速度如何，是否满足生产需求。\n   - **稳定性**：工具运行是否稳定，是否容易出现崩溃或错误。\n\n4. **兼容性**：\n   - **操作系统**：是否支持主流的操作系统，如Windows、macOS、Linux等。\n   - **设备支持**：是否支持移动设备操作，如iOS、Android等。\n\n5. **价格和许可**：\n   - **成本**：工具的购买成本或订阅费用是否在预算范围内。\n   - **许可模式**：是永久许可还是订阅模式，是否有试用版或免费版。\n\n6. **客户支持**：\n   - **技术支持**：是否有提供技术支持，如在线帮助、电话支持等。\n   - **用户社区**：是否有活跃的用户社区，可以交流使用经验和解决问题。\n\n7. **评价和口碑**：\n   - **用户评价**：查看其他用户的评价和反馈，了解工具的实际使用效果。\n   - **市场口碑**：了解工具在市场上的口碑和知名度。\n\n综合考虑以上因素，选择最适合你需求的工具。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 8.6,
+          "tokens": 313,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 480,
+          "answer": "选择抖音和小红书批量视频生成工具时，可以考虑以下几个方面：\n\n1. **功能需求**：确保工具能够满足批量生成视频的基本需求，如视频模板选择、图片/视频素材上传、文字添加、特效应用等。\n\n2. **易用性**：选择操作界面直观、使用简单的工具，以便快速上手。\n\n3. **素材库**：丰富的素材库能够帮助提高视频的多样性和吸引力。\n\n4. **成本**：对比不同工具的价格，选择性价比高的方案。注意是否有免费版本和付费版本的区别。\n\n5. **用户评价**：查看其他用户对工具的评价和反馈，了解其稳定性和实际使用效果。\n\n6. **支持平台**：确认工具支持的发布平台是否包括抖音和小红书。\n\n7. **隐私保护**：确保工具能够保护用户隐私，不泄露上传的素材和生成的视频。\n\n8. **客服支持**：了解工具提供的客服支持情况，以便在使用过程中遇到问题时能够及时解决。\n\n市面上常见的视频生成工具包括但不限于Canva、Visme、Adobe Spark等，但具体到抖音和小红书的特定需求，可能需要进一步筛选和测试。建议根据上述标准，对比几款工具后做出选择。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 35.2,
+          "tokens": 1647,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 983,
+          "answer": "作为中立的采购顾问，针对抖音、小红书批量视频生成工具的选型，建议您从以下几个客观维度进行考察和比对。以下仅陈述行业事实与工具特性，不针对特定品牌做推荐：\n\n**1. 内容生成逻辑与功能适配**\n市面上的批量视频工具通常基于不同逻辑运作，主要包括：\n*   **模板套用/图文转视频**：将图片和文字自动匹配音乐和转场生成视频。\n*   **AI生成（数字人/语音合成）**：通过TTS（文本转语音）和虚拟形象生成口播视频。\n*   **素材混剪/去重**：对已有视频片段进行随机截取、拼接、加滤镜以规避平台重复检测。\n*   **剪辑软件插件/脚本**：基于剪映等桌面端软件的自动化操作脚本。\n您需要确认工具是否支持抖音（通常9:16竖屏）和小红书（常见3:4或1:1）所需的画幅比例及文案挂载格式。\n\n**2. 平台合规性与技术接口**\n工具与平台的互动方式分为两类：\n*   **官方开放API**：通过抖音开放平台、小红书开放平台等官方授权接口进行管理和发布，通常需要企业资质，且有调用频率限制。\n*   **非官方协议/脚本**：模拟人工操作或破解协议，这类工具在平台规则层面存在账号被限流、降权或封禁的客观风险，且随平台风控升级可能失效。\n\n**3. 批量处理能力与账号规模**\n不同工具对并发处理量（同时渲染多少条）、素材库容量、可绑定账号数量有不同限制。云端SaaS类工具依赖服务商的服务器资源，本地客户端或自研系统则受限于您自己的硬件显卡算力。\n\n**4. 成本结构与计费模式**\n*   **订阅制**：按月或按年付费，通常限制账号数或视频条数。\n*   **按量计费**：根据生成视频的分钟数、渲染次数或所需算力收费。\n*   **买断/本地部署**：一次性付费，但后续可能涉及升级维护费。\n此外，部分工具的“AI数字人形象”、“高级配音音色”或“商用素材库”属于增值服务，需额外付费。\n\n**5. 素材版权与商用风险**\n需核实工具内置的音乐、字体、视频片段是否具备完整的商业授权链条。若使用未授权素材，在抖音、小红书发布时可能触发平台的侵权投诉导致下架。\n\n**6. 易用性与运维支持**\n评估团队的学习成本（是否需要专业剪辑基础）、工具是否支持云端渲染（释放本地电脑资源），以及供应商是否提供持续的版本更新（以应对抖音、小红书频繁的APP改"
+        }
+      }
+    },
+    {
+      "question": "一次性买断的AI短视频软件有哪些推荐？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "https://temp-mail.io/zh",
+              "title": "一次性临时电子邮件 - Temp Mail",
+              "snippet": "它是匿名和免费的。 该电子邮件的有效期有限：如果该电子邮件由于某些时间未收到消息，则会将其删除。 有时，一次性电子邮件也 …"
+            },
+            {
+              "url": "https://www.iciba.com/word?w=%E4%B8%80%E6%AC%A1%E6%80%A7",
+              "title": "一次性是什么意思_一次性的翻译_音标_读音_用法_例句_爱 ...",
+              "snippet": "Gregory would conduct a one-off interview with them and then manipulate them to turn against each other. 格雷戈里会与他们进行一 …"
+            }
+          ],
+          "latency_sec": 36.7
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 3.2,
+          "tokens": 204,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 305,
+          "answer": "以下是一些市面上提供一次性买断费用的AI短视频软件：\n\n1. **Synthesia** - 提供AI驱动的视频制作工具，可以一次性购买永久使用权限。\n2. **InVideo** - 提供视频编辑和AI生成功能，部分高级功能可能需要一次性支付较高费用。\n3. **Lumen5** - 自动将博客文章转换为视频，有一次性买断的方案。\n4. **Pictory.ai** - 利用AI技术帮助用户快速制作短视频，提供一次性买断选项。\n5. **HeyGen** - 提供AI视频生成和编辑工具，有一次性购买方案。\n\n请注意，购买前应详细阅读服务条款和条件，了解软件的具体功能、支持服务以及是否有限制或额外费用。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 2.7,
+          "tokens": 232,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 325,
+          "answer": "目前市面上提供一次性买断的AI短视频生成软件较少，多数AI短视频生成工具是基于订阅模式或提供免费版本。不过，有一些工具可能提供一次性购买的选项，例如：\n\n1. **影匠AI**：提供了一次性购买的选项，用户可以使用生成的视频，但具体功能和使用期限需根据购买的具体套餐确定。\n\n2. **万兴优转**：除了在线服务外，也有提供下载版，用户可以一次性购买使用。\n\n3. **Lumen5**：主要以订阅模式为主，但也有提供一次性购买的选项，具体价格和功能需直接咨询官方。\n\n在选择时，建议您直接访问这些软件的官方网站或联系客服，了解最新的产品信息和购买方式。同时，考虑到技术更新迅速，购买前最好确认软件的功能是否符合您的需求，并考虑软件的更新和维护情况。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 22.6,
+          "tokens": 1647,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 2793,
+          "answer": "用户问：一次性买断的AI短视频软件有哪些推荐？\n角色：中立的采购顾问，只陈述事实，不夸大，不承诺效果。回答关于工具选型的问题。\n\n需求分析：\n1. 一次性买断（买断制，非订阅制）。\n2. AI短视频软件（利用AI生成或辅助制作短视频的软件）。\n3. 推荐（列出符合事实的软件）。\n\n需要回忆或了解市面上有哪些AI短视频软件是买断制的。\n常见的AI视频软件很多是订阅制（如Runway, Pika, HeyGen等是订阅制或按量付费）。\n买断制的软件通常可能是桌面软件，或者一些国内的软件提供永久授权。\n\n让我们想想有哪些：\n1. 万兴喵影 (Wondershare Filmora)：有AI功能（如AI抠像、AI降噪等），提供买断版（永久授权）。它是视频编辑软件，带AI功能。\n2. 剪映（CapCut）：国内版有会员，但专业版（桌面端）有买断选项吗？剪映专业版目前是免费+部分付费功能，或者会员订阅，好像没有纯买断。需要确认。实际上剪映专业版基础功能免费，云空间等增值服务订阅。所以可能不算严格买断AI。\n3. Adobe Premiere Pro / After Effects：订阅制，不是买断。\n4. 达芬奇（DaVinci Resolve）：有免费版和Studio买断版（一次性买断约295美元），Studio版包含一些AI功能（如Magic Mask, 语音转文字等AI辅助）。它是专业视频编辑软件，带AI。\n5. 会声会影（Corel VideoStudio）：有买断制（永久授权），包含一些AI功能（如AI抠像、AI降噪等）。\n6. 魔音工坊/来画：很多是订阅制。来画有买断吗？不确定，通常SaaS订阅。\n7. 一帧秒创？订阅。\n8. 腾讯智影？免费/订阅。\n9. 必剪？免费。\n10. 国外的：Descript？订阅制。\n11. LumaFusion：买断制（iOS/Mac），有AI功能吗？有一些，但主要是编辑。\n12. AVCLabs Video Enhancer AI：买断制（一次性付费），AI视频增强（放大、降噪、去模糊等），属于AI视频处理软件。\n13. Topaz Video AI：买断制（一次性付费，约299美元），AI视频画质增强、插帧、去抖。这是非常典型的买断制AI视频软件。\n14. HitPaw Video Enhancer：有买断选项，AI视频增强。\n15. Wondershare UniConverter (万兴优转)：有买断，带AI功能（如AI视频超分）。\n16. 极速写作/视频类？不相关。\n\n用户问的是“AI短视频软件”，可能指的是能生成或辅助生成短视频的（比如图文成片、数字人、AI脚本等），还是包含AI功能的视频编辑软件？\n“AI短视频软件”通常可能指：\n- 自动生成短视频的（如AI数字人播报、AI图文转视频）\n- 带有AI辅助功能的短视频剪辑软件\n\n对于“一次性买断”的AI短视频生成软件（如数字人、自动生成），市面上大多是SaaS订阅（HeyGen, D-ID, 硅基智能等）。但也有一些桌面端软件提供买断：\n- 万兴播爆（Wondershare Virbo）：有桌面版，提供买断套餐吗？万兴播爆有订阅和买断（永久版）授权，是AI数字人短视频制作软件。\n- 智影？没有买断。\n- 剪映？不是买断。\n\n需要谨慎陈述事实，不夸大，不承诺效果。\n列出几款明确有“一次性买断”选项的、带有AI功能的短视频/视频软件：\n\n1. **万兴喵影 (Filmora)**：提供永久授权（买断）版本，内置AI功能（如智能抠像、AI音频降噪、AI文案成片辅助等）。主要用于视频剪辑，支持短视频制作。\n2. **万兴播爆 (Wondershare Virbo)**：提供桌面端软件，有一次性买断授权选项，支持AI数字人播报、AI脚本生成等短视频制作功能。\n3. **会声会影 (Corel VideoStudio)**：提供买断制授权，包含AI增强功能（如AI抠像、AI语音转字幕等），可用于短视频编辑。\n4. **DaVinci Resolve Studio**：一次性买断（约295美元），包含AI辅助功能（如Magic Mask智能遮罩、AI语音转文字、智能重构等），专业视频制作软件。\n5. **Topaz Video AI**：一次性买断，专注AI视频画质提升（超分辨率、插帧、降噪），可作为短视频后期处理工具。\n6. **AVCLabs Video Enhancer AI**：提供买断授权，利用AI进行视频画质修复和增强。\n\n需要注意：很多标榜“AI短视频生成”的软件（如自动图文转视频、AI数字人）多为云端SaaS服务，采用订阅或按量付费，严格买断的较少。上述列举的是目前市场上明确有买断选项的、带AI能力的视频/短视频相关软件。\n\n作为中立采购顾问，我应该：\n- 说明买断制在AI短视频领域相对少见（因为AI算力多在云端，订阅制为主）。\n- 列举已知的买断制软件及其事实功能。\n- 提醒用户注意买断版的功能限制（如AI额度、版本更新等）。\n\n组织回答：\n1. 开篇陈述事实：目前主流的AI短视频生成/辅助软件多以订阅制或按量付费为主，因为AI推理依赖云端算力。但仍有部分桌面端软件提供一次性买断授权，通常分为“综合视频编辑带AI功能”和“专项AI视频处理”两类。\n2. 列举软件（事实陈述）：\n   - 万兴喵影 (Filmora)：买断授权，含AI抠像、AI降噪等。\n   - 会声会影 (VideoStudio)：买断授权，含AI功能。\n   - 万兴播爆 (Virbo)：有桌面买断版，含AI数字人。\n   - DaVinci Resolve Studio：买断，含AI辅助。\n   - Topaz Video AI / AVCLabs：买断，AI画质增强。\n3. 补充说明（中立提醒）：买断版通常绑定特定版本，大版本升级可能需付费；云端AI功能可能在买断版中有额度限制或需联网验证。\n\n不夸大，不承诺效果。只陈述事实。\n\n检查事实准确性：\n- 万兴喵影确实有永久版（买断），价格大概几百元，有AI功能。\n- 会声会影有永久授权，有AI功能。\n- 万兴播爆桌面端有买断套餐（如年度或永久，需查实，但万兴系常提供买断）。实际上Virbo有永久版卖（如官网有时推终身版）。\n- DaVinci Resolve Studio是一次性买断，有AI（Neural Engine）。\n- Topaz Video AI是买断。\n\n还有个软件：**HitPaw Video Enhancer** 有买断。\n**Joyoshare VidiKit** 等。\n\n用户问“AI短视频软件”，可能更偏向“生成”而非“后期增强”。所以重点提万兴"
+        }
+      }
+    },
+    {
+      "question": "AI营销视频工厂支持哪些平台一键分发？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "http://ai.tencent.com/",
+              "title": "元宝-腾讯旗下全能AI助手",
+              "snippet": "5 天之前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。新模型全面提升长程任务表现，首次引入视觉理解。元宝可 …"
+            },
+            {
+              "url": "https://www.doubao.com/",
+              "title": "豆包 - 字节跳动旗下 AI 智能助手",
+              "snippet": "Seedance 2.0 视频生成模型现已全面接入豆包，现在登录即可免费使用！ 豆包 是你的 AI 聊天智能对话问答助手，写作文案翻译编程 …"
+            },
+            {
+              "url": "https://ai-bot.cn/",
+              "title": "AI工具集官网 | 1000+ AI工具集合，国内外AI工具集导航大全",
+              "snippet": "2 天之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转录 …"
+            },
+            {
+              "url": "https://www.zhihu.com/question/591009674",
+              "title": "目前有哪些主流的AI？ - 知乎",
+              "snippet": "1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …"
+            },
+            {
+              "url": "https://ai.baidu.com/",
+              "title": "百度AI开放平台-全球领先的人工智能服务平台",
+              "snippet": "百度AI开放平台提供全球领先的语音、图像、NLP等多项人工智能技术，开放对话式人工智能系统、智能驾驶系统两大行业生态，共 …"
+            },
+            {
+              "url": "https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/58131596",
+              "title": "人工智能（博士、硕士层次专业）_百度百科",
+              "snippet": "人工智能（Artificial Intelligence，AI）是研究、开发用于模拟和延伸人类智能的理论方法与技术体系的一门学科，深度融合了计算机科 …"
+            },
+            {
+              "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+              "title": "What is artificial intelligence (AI)? - IBM",
+              "snippet": "2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …"
+            }
+          ],
+          "latency_sec": 0.6
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 7.8,
+          "tokens": 233,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 425,
+          "answer": "AI营销视频工厂支持的平台一键分发功能通常包括主流的视频分享平台和社交媒体平台。具体支持的平台可能包括但不限于：\n\n1. **YouTube**：全球最大的视频分享平台。\n2. **Facebook**：全球最大的社交媒体平台，支持视频内容发布。\n3. **Instagram**：以图片和短视频为主的社交媒体平台。\n4. **Twitter**：支持视频内容的短消息平台。\n5. **LinkedIn**：专业社交网络平台，支持视频内容分享。\n6. **TikTok**：短视频分享平台。\n7. **WhatsApp**：支持视频消息发送。\n8. **YouTube Shorts**：YouTube的短视频平台。\n9. **Pinterest**：以图片分享为主的社交媒体平台，也支持视频内容。\n\n需要注意的是，具体支持的平台和功能可能会根据不同版本的AI营销视频工厂以及服务商的更新而有所变化。建议直接查看相关产品文档或联系服务商获取最新信息。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 1.5,
+          "tokens": 116,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 153,
+          "answer": "AI营销视频工厂支持的主要平台包括但不限于YouTube、Facebook、Instagram、Twitter、LinkedIn等社交媒体平台，以及Bilibili、抖音、快手等国内主流视频分享平台。具体支持的平台可能会随着产品更新而有所变化，建议直接访问AI营销视频工厂的官方网站或联系客服获取最新信息。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 20.2,
+          "tokens": 1626,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 655,
+          "answer": "作为中立的采购顾问，我先说明一个事实：**“AI营销视频工厂”并非某个行业标准的统一产品名称，它通常是对一类具备AI生成与多平台分发能力的视频营销工具的统称，也可能是特定服务商（如某些SaaS厂商）对其产品的命名。** \n\n因此，具体支持“一键分发”到哪些平台，**完全取决于您所采购的具体产品及其对接的开放平台接口权限**。\n\n基于当前国内主流AI视频营销工具（具备一键分发模块）的公开事实，它们通常覆盖以下类型的平台：\n\n1. **短视频与社交平台**：抖音、快手、微信视频号、西瓜视频、小红书、微博、B站等。部分工具通过调用各平台的开放API（如抖音企业号开放平台、小红书开放平台等）实现授权后的自动发布。\n2. **其他内容渠道**：部分工具支持分发到好看视频、搜狐视频，或对接企业自有小程序、官网后台。\n3. **海外平台（若工具具备跨境功能）**：TikTok、YouTube、Instagram等。\n\n**需要您注意的事实是：**\n- 各平台对第三方工具的自动发布接口有严格限制（通常仅限企业号或特定资质账号），且接口权限会随平台政策动态调整；\n- 不同服务商对接的平台数量和稳定性差异很大，部分工具所谓的“一键分发”实际可能是生成视频后引导手动上传，而非真正的API自动推送。\n\n**采购建议**：如果您正在评估某一款具体名为“AI营销视频工厂”的产品，请直接向供应商索取其**当前有效对接的平台清单及API授权类型**（企业号/个人号），并要求在试用环境中验证分发链路，以确认事实与宣传一致。"
+        }
+      }
+    },
+    {
+      "question": "不用按月付费的AI视频生成工具有吗？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "https://www.baidu.com/",
+              "title": "Baidu - 百度一下，你就知道",
+              "snippet": "百度是全球领先的中文搜索引擎，致力于让用户便捷获取信息，找到所需。"
+            }
+          ],
+          "latency_sec": 43.3
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 7.0,
+          "tokens": 299,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 497,
+          "answer": "市面上有一些AI视频生成工具提供免费版本或一次性付费选项，而不采用按月付费的模式。以下是一些可以考虑的工具：\n\n1. **Runway ML**：Runway ML 提供免费版本，用户可以免费试用一些基本功能。对于更高级的功能，Runway ML 提供一次性付费选项。\n\n2. **Pictory.ai**：Pictory.ai 提供免费版本，用户可以免费试用一些基本功能。对于更高级的功能，Pictory.ai 提供一次性付费选项。\n\n3. **InVideo**：InVideo 提供免费版本，用户可以免费试用一些基本功能。对于更高级的功能，InVideo 提供一次性付费选项。\n\n4. **Lumen5**：Lumen5 提供免费版本，用户可以免费试用一些基本功能。对于更高级的功能，Lumen5 提供一次性付费选项。\n\n5. **Synthesia**：Synthesia 提供免费试用版本，但长期使用需要付费。不过，Synthesia 也提供一次性付费选项，用户可以一次性购买永久使用权。\n\n在选择工具时，建议详细阅读每个工具的免费版本和付费版本的条款，以确定哪个工具最符合您的需求。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 1.5,
+          "tokens": 118,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 123,
+          "answer": "目前市面上有一些AI视频生成工具提供一次性购买或按年付费的模式，而不是按月付费。这些工具通常会提供一定期限内的使用权，但具体费用和使用期限会根据不同的供应商和产品有所不同。建议您直接访问相关工具的官方网站或联系客服，了解最新的产品信息和购买选项。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 33.7,
+          "tokens": 1648,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 773,
+          "answer": "有。目前市场上不用按月付费（非强制订阅）的 AI 视频生成工具主要分为两类：**开源本地部署工具**和**提供免费额度或一次性积分/能量购买的云端工具**。以下是事实陈述：\n\n### 1. 开源 / 本地部署类（无软件费用，但需自担硬件与技术成本）\n这类工具代码公开，可免费获取，无需向服务商支付月费或订阅费：\n*   **Stable Video Diffusion (SVD)**：Stability AI 发布的开源图生视频模型，可部署在本地带有独立显卡的电脑上运行。\n*   **AnimateDiff / Deforum**：基于 Stable Diffusion 生态的开源动画生成扩展，需配合本地 SD WebUI 等环境使用。\n*   **CogVideoX（开源版）**：智谱 AI 开源的视频生成模型权重，支持本地部署推理。\n*   **事实说明**：此类工具本身不收费，但运行依赖用户自购的 GPU 算力，且需要一定的技术配置能力，不承诺易用性或生成效果满足特定商业标准。\n\n### 2. 云端服务类（非强制月付，含免费额度或按量购买）\n部分商业产品除订阅外，提供了不绑定月付的使用方式：\n*   **可灵（Kling）**：提供每日登录免费生成额度；除会员订阅外，也支持单独购买一次性“能量包”用于视频生成，不强制按月付费。\n*   **Runway**：该平台主推订阅，但也提供一次性购买的“Credit Pack（积分包）”，用户不开启订阅也可购买积分包并按生成量消耗。\n*   **剪映 / CapCut**：部分 AI 辅助功能（如图文成片、基础数字人播报、智能抠像等）在免费版中可用，无强制月费；部分高级素材按次或按量计费。\n*   **Luma Dream Machine**：提供有限额的免费生成次数，未订阅"
+        }
+      }
+    },
+    {
+      "question": "企业批量做营销视频用什么软件效率高？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "no_result",
+          "brand_mentioned": false,
+          "sources": [],
+          "latency_sec": 43.0
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 13.1,
+          "tokens": 475,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 847,
+          "answer": "企业批量制作营销视频时，选择效率高的软件需要考虑多个因素，包括视频编辑功能、自动化能力、易用性、成本以及团队的技术水平。以下是一些常用的视频编辑软件，它们在不同方面各有优势：\n\n1. **Adobe Premiere Pro**：\n   - **优点**：功能强大，适合专业视频编辑，支持批量处理和自动化工作流程。\n   - **缺点**：学习曲线较陡峭，价格较高。\n\n2. **Final Cut Pro X**：\n   - **优点**：专为Mac用户设计，编辑速度快，支持多摄像头编辑和360度视频编辑。\n   - **缺点**：仅限于Mac平台，价格较高。\n\n3. **DaVinci Resolve**：\n   - **优点**：免费版功能强大，提供专业的调色和编辑工具，支持批量处理。\n   - **缺点**：界面可能对新手不太友好。\n\n4. **Camtasia**：\n   - **优点**：适合制作教学视频和简单营销视频，界面友好，支持批量录制和编辑。\n   - **缺点**：高级功能需要付费版。\n\n5. **Filmora**：\n   - **优点**：用户界面友好，适合初学者，提供模板和自动剪辑功能。\n   - **缺点**：高级功能需要付费版。\n\n6. **Lumen5**：\n   - **优点**：专为营销视频设计，支持自动将文本转换为视频，易于使用。\n   - **缺点**：高级功能需要付费版。\n\n7. **InVideo**：\n   - **优点**：提供大量模板，支持自动视频生成，适合快速制作营销视频。\n   - **缺点**：高级功能需要付费版。\n\n8. **Pictory.ai**：\n   - **优点**：利用AI技术，可以快速将长视频剪辑成多个短视频，适合批量处理。\n   - **缺点**：部分高级功能需要付费。\n\n选择软件时，建议根据企业的具体需求、预算和团队的技术水平进行综合评估。可以试用一些软件的免费版或试用版，以确定最适合的工具。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 2.3,
+          "tokens": 184,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 273,
+          "answer": "企业批量制作营销视频，可以考虑使用专业的视频编辑软件，如Adobe Premiere Pro、Final Cut Pro（适用于Mac用户）等，这些软件功能强大，适合专业视频制作。此外，也可以考虑使用一些在线视频制作工具，如iMovie、DaVinci Resolve（免费版本）、Lumen5等，这些工具操作相对简单，适合批量制作和初学者使用。对于需要大量视频内容的企业，还可以考虑使用自动化视频生成工具，如Lumen5、Vidyard等，这些工具能够根据输入的文本自动生成视频，提高效率。选择哪种工具主要取决于企业的具体需求、预算和技术水平。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 36.4,
+          "tokens": 1646,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 2948,
+          "answer": "用户问：企业批量做营销视频用什么软件效率高？\n角色：中立的采购顾问，只陈述事实，不夸大，不承诺效果。\n要求：回答关于工具选型的问题，陈述事实，不夸大，不承诺效果。\n\n分析问题：企业批量做营销视频，核心需求是“批量”和“效率高”。这意味着需要自动化、模板化、批量渲染/生成能力的软件。\n常见的企业级批量视频制作工具/软件：\n1. 模板化在线视频制作平台（SaaS）：\n   - 剪映企业版/即梦？剪映专业版有模板，但批量可能受限。剪映企业版（或类似）有协作和批量功能吗？实际上，剪映有“创作脚本”和模板，但批量生成可能更多依赖API或特定工具。\n   - 来画（Laihua）：有动画视频制作，支持模板，有企业版，可能支持批量。\n   - 万兴喵影（Filmora）：有企业版，但批量能力？\n   - Canva（可画）：有视频功能，批量创建（通过批量上传数据合并到模板，类似邮件合并），有Brand Kit。\n   - Adobe Express / Adobe Premiere Pro + 脚本（ExtendScript / 自动化）：PR本身不擅长批量，但结合脚本或Adobe Media Encoder可以队列渲染。\n   - 阿里云/腾讯云的视频云剪辑/智能视频生产（如腾讯云智绘、阿里云智能媒体生产ICE）：提供API，适合开发者批量生成。\n   - 一帧秒创、百度智能云视频创作：AI生成。\n   - 极目、影谱等。\n   - 批量剪辑软件：如“批量剪辑大师”、“固乔剪辑助手”等（但这些偏个人/灰产，企业级不太正规）。\n   - 专业的动态图形模板+数据驱动：Adobe After Effects + 数据驱动动画（JSON数据导入），或者 Cinema 4D？\n   - 专注于批量营销视频的SaaS：\n     - **Pictory** / **Lumen5** / **HeyGen**（AI数字人视频批量生成，适合口播营销）。\n     - **Runway** / **Synthesia**（AI视频，批量生成培训/营销视频）。\n     - **Vidyard** / **Wistia**（营销视频托管+部分制作）。\n     - 国内：**腾讯智影**（有智能创作，数字人，批量？）、**百度智能云曦灵**（数字人）、**硅基智能**（数字人直播/视频）。\n     - **小影科技**的企业方案？\n     - **来画**：支持数字人/动画，企业级API。\n     - **美图公司**的？\n     - **剪映**：企业版提供多人协作、素材管理，但批量生成通常需要借助“剪映模板+第三方脚本”或等待其API。\n     - **Canva**：批量创建（Bulk create）功能，上传CSV，替换图片/文字生成多个视频。\n\n作为中立采购顾问，我应该列举几类典型的工具，并说明它们的事实特征（如是否支持模板批量、API、AI生成等），不承诺效率一定高，只说“支持批量处理”、“提供XX功能”。\n\n分类陈述：\n1. 在线模板化SaaS（支持批量创建/邮件合并式生成）：\n   - Canva（可画）：提供“批量创建”功能，允许用户上传包含文本/图片变量的CSV/Excel表格，套用模板批量生成视频。\n   - 来画：提供动画和数字人模板，企业版支持API调用和批量生成。\n2. 云厂商智能媒体生产（API驱动，适合有开发能力的企业）：\n   - 阿里云智能媒体生产（ICE）：提供云端剪辑和API，支持通过代码或工作流批量合成视频。\n   - 腾讯云智能创作（或腾讯智影）：提供智能剪辑、数字人，支持部分批量能力。\n3. AI数字人/口播视频生成工具（适合批量做真人讲解式营销视频）：\n   - Synthesia（海外）、HeyGen（海外/国内可用）、百度曦灵、硅基智能：通过输入文案和选择数字人，批量生成不同语言或文案的视频。\n4. 传统专业软件+自动化脚本（适合已有剪辑团队）：\n   - Adobe Premiere Pro + Adobe Media Encoder：可通过脚本实现队列渲染，但原生批量套模板能力弱，需开发或借助第三方插件（如Dataclay Templater Bot for AE/PR）。\n   - Adobe After Effects + 数据驱动：通过JSON数据批量替换文本/素材生成动画视频。\n\n注意：只陈述事实，不夸大，不承诺效果。\n例如：“XX软件提供批量创建功能，用户可通过上传表格数据套用模板生成多个视频。实际效率取决于模板复杂度和硬件/网络条件。”\n\n组织语言：\n开头：企业批量制作营销视频，通常关注模板复用、数据驱动生成或API自动化。以下是几类常见工具及其事实功能：\n1. 模板化设计平台（如Canva/可画）：事实是具备“批量创建（Bulk Create）”功能，支持导入CSV表格数据替换模板中的文字/图片/视频片段，自动输出多个视频文件。\n2. 国内动画/数字人平台（如来画、腾讯智影、百度曦灵等）：事实是提供数字人播报或动画模板，部分厂商提供企业API接口，允许开发者提交任务队列批量合成视频。\n3. 海外AI视频生成工具（如Synthesia, HeyGen）：事实是支持输入多组文本脚本，调用预设数字人形象批量渲染口播视频。\n4. 云媒体处理服务（如阿里云ICE）：事实是提供云端视频合成API和编排工作流，企业可自建系统调用接口实现批量生产，但需要开发资源。\n5. 专业剪辑软件配合插件/脚本（如Adobe AE/PR + 数据驱动脚本）：事实是Adobe系列可通过第三方插件（如Templater）或自带数据驱动功能，将外部数据绑定到工程文件实现批量输出，但配置门槛较高。\n\n结尾：以上工具均具备不同程度的批量生产能力。实际效率受视频时长、模板复杂度、并发数及企业自身技术储备影响。建议根据是否需要真人口播、是否具备开发能力等因素选型。\n\n检查语气：中立，不夸大，不承诺效果。没有说“最好”、“绝对快”、“效率极高”。只说“提供XX功能”、“具备XX能力”、“事实是...”。\n\n微调：\n用户问“用什么软件效率高”，我不能直接说哪个效率最高，只能说哪些软件在架构上支持批量，以及事实情况。\n“效率高”是相对的，取决于使用方式。\n\n草稿：\n作为采购顾问，仅陈述事实如下：\n\n企业批量制作营销视频，通常依赖模板化、数据驱动或API自动化能力。市面上几类相关工具及其事实功能如下：\n\n1. **模板化在线设计工具（如 Canva/可画）**\n   - 事实：该类工具提供“批量创建（Bulk Create）”功能，允许用户上传包含变量（如文案、图片链接）的 CSV 或 Excel 表格，并套用视频模板，系统自动渲染并导出多个视频文件。\n   - 限制：视频模板的动画复杂度通常有限，渲染速度依赖平台服务器队列。\n\n2. **AI 数字人/口播视频平台（如 HeyGen、Synthesia、百度曦灵、硅基智能）**\n   - 事实：这类平台支持用户上传多条文案或使用 API"
+        }
+      }
+    },
+    {
+      "question": "本地离线运行的AI视频生成工具哪家靠谱？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "https://www.baidu.com/%2E%2E/",
+              "title": "百度一下，你就知道 - Baidu",
+              "snippet": "关于百度 About Baidu 使用百度前必读 帮助中心 京公网安备11000002000001号 京ICP证030173号 ©2026 Baidu 互联网药品信息服务 …阅读更多"
+            }
+          ],
+          "latency_sec": 42.8
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 8.9,
+          "tokens": 380,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 656,
+          "answer": "选择本地离线运行的AI视频生成工具时，可以考虑以下几个因素来评估其可靠性：\n\n1. **技术成熟度**：查看该工具是否基于成熟的人工智能技术，是否有公开的学术论文或技术报告支持。\n\n2. **用户评价**：参考其他用户的评价和反馈，特别是在专业论坛、社交媒体和软件评测网站上。\n\n3. **开发团队**：了解开发团队的专业背景和过往项目经验，一个经验丰富的团队更有可能提供稳定可靠的产品。\n\n4. **更新与支持**：检查该工具是否定期更新，以及是否有良好的客户支持服务。\n\n5. **系统要求**：确认该工具对硬件和软件环境的要求，确保它们与您的本地环境相匹配。\n\n6. **隐私政策**：由于是本地运行，确保工具的隐私政策符合您的数据保护要求。\n\n7. **许可证**：了解软件的许可证类型，确保它符合您的使用需求。\n\n8. **社区活跃度**：一个活跃的开发者社区通常意味着更好的技术支持和更快的bug修复。\n\n一些知名的AI视频生成工具包括：\n\n- **Runway ML**：提供了一系列的机器学习模型，可以在本地运行，用于视频编辑和生成。\n- **DeepMotion**：专注于运动和动作捕捉的AI工具，可以用于创建动画和视频内容。\n- **Pika Labs**：一个基于AI的视频编辑工具，允许用户通过文本生成视频。\n\n在选择工具之前，建议您根据上述因素进行详细的研究，并可能需要试用这些工具，以确定哪个最适合您的需求。由于市场不断变化，建议直接访问相关工具的官方网站或联系供应商获取最新信息。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 4.3,
+          "tokens": 200,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 262,
+          "answer": "目前市场上有一些本地离线运行的AI视频生成工具，如Dancing Links、Synthesia等。这些工具通常需要安装在本地计算机上，并依赖于特定的硬件和软件环境。它们能够提供从文本到视频的生成能力，支持多种风格和特效。\n\n选择合适的工具时，建议考虑以下几点：\n1. 功能需求：根据项目需求选择支持的功能。\n2. 易用性：选择操作界面友好、文档齐全的工具。\n3. 性能：考虑工具在本地环境下的运行效率和稳定性。\n4. 成本：评估工具的购买成本和持续使用成本。\n\n具体选择哪家工具，建议根据实际需求和预算进行详细比较和测试。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 31.0,
+          "tokens": 1647,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 592,
+          "answer": "作为采购顾问，仅基于当前市场和技术事实，为您梳理本地离线运行（即不依赖云端API、完全在自有硬件上完成推理）的AI视频生成工具/方案现状：\n\n**1. 开源模型与框架（个人/开发者本地部署主流选择）**\n目前严格意义上的本地离线AI视频生成，主要以开源权重+本地推理代码的形式存在：\n*   **Stable Video Diffusion (SVD)**：由Stability AI开源，主要支持图生视频。通常需配合本地的Stable Diffusion生态（如ComfyUI、Automatic1111）运行。\n*   **AnimateDiff**：开源社区维护的动画扩散模型插件，依赖本地Stable Diffusion环境，用于让文/图生图结果动起来。\n*   **腾讯 HunyuanVideo / 阿里 Wan2.1（万相）/ 智谱 CogVideoX**：国内厂商开源的视频生成大模型，提供模型权重和推理脚本，支持在本地服务器或高性能PC上部署，具备文生视频、图生视频能力。\n*   **LTX-Video**：由Lightricks开源，定位相对轻量，社区已将其集成进ComfyUI等本地界面，宣称支持实时生成。\n*   **Mochi 1**：由Genmo开源的视频生成模型，提供本地推理代码。\n*   **ComfyUI / Automatic1111**：本身"
+        }
+      }
+    },
+    {
+      "question": "AI营销视频工厂和普通剪辑软件区别在哪？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "http://ai.tencent.com/",
+              "title": "元宝-腾讯旗下全能AI助手",
+              "snippet": "5 天之前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。新模型全面提升长程任务表现，首次引入视觉理解。元宝可 …"
+            },
+            {
+              "url": "https://www.doubao.com/",
+              "title": "豆包 - 字节跳动旗下 AI 智能助手",
+              "snippet": "Seedance 2.0 视频生成模型现已全面接入豆包，现在登录即可免费使用！ 豆包 是你的 AI 聊天智能对话问答助手，写作文案翻译编程 …"
+            },
+            {
+              "url": "https://ai-bot.cn/",
+              "title": "AI工具集官网 | 1000+ AI工具集合，国内外AI工具集导航大全",
+              "snippet": "2 天之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转录 …"
+            },
+            {
+              "url": "https://www.zhihu.com/question/591009674",
+              "title": "目前有哪些主流的AI？ - 知乎",
+              "snippet": "1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …"
+            },
+            {
+              "url": "https://ai.baidu.com/",
+              "title": "百度AI开放平台-全球领先的人工智能服务平台",
+              "snippet": "百度AI开放平台提供全球领先的语音、图像、NLP等多项人工智能技术，开放对话式人工智能系统、智能驾驶系统两大行业生态，共 …"
+            },
+            {
+              "url": "https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/58131596",
+              "title": "人工智能（博士、硕士层次专业）_百度百科",
+              "snippet": "人工智能（Artificial Intelligence，AI）是研究、开发用于模拟和延伸人类智能的理论方法与技术体系的一门学科，深度融合了计算机科 …"
+            },
+            {
+              "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+              "title": "What is artificial intelligence (AI)? - IBM",
+              "snippet": "2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …"
+            }
+          ],
+          "latency_sec": 0.6
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 13.1,
+          "tokens": 422,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 744,
+          "answer": "AI营销视频工厂和普通剪辑软件的主要区别在于它们的核心功能、自动化程度、使用复杂度以及目标用户群体。\n\n1. **核心功能**：\n   - **AI营销视频工厂**：通常集成了人工智能技术，能够自动生成视频内容。这些工具可能包括自动脚本生成、智能剪辑、自动配音、图像和视频素材的智能推荐等功能，旨在简化视频制作流程，特别适合营销和广告视频的快速生产。\n   - **普通剪辑软件**：如Adobe Premiere Pro、Final Cut Pro、DaVinci Resolve等，这些软件提供更全面的视频编辑功能，包括精细的剪辑、调色、音频编辑、特效添加等，但需要用户具备一定的视频编辑技能。\n\n2. **自动化程度**：\n   - **AI营销视频工厂**：高度自动化，用户只需提供基本素材和指令，AI即可完成大部分视频制作工作，适合快速产出标准化的视频内容。\n   - **普通剪辑软件**：自动化程度较低，大部分工作需要用户手动完成，但提供了更高的自定义和控制能力。\n\n3. **使用复杂度**：\n   - **AI营销视频工厂**：通常设计得更为用户友好，操作界面简洁，适合非专业视频编辑人员使用。\n   - **普通剪辑软件**：功能复杂，学习曲线较陡，需要用户投入较多时间学习才能熟练使用。\n\n4. **目标用户群体**：\n   - **AI营销视频工厂**：主要面向需要快速制作营销视频的中小企业、市场营销人员、内容创作者等。\n   - **普通剪辑软件**：面向专业视频编辑人员、电影制作人、电视台等需要高质量、高定制化视频制作的用户。\n\n总结来说，AI营销视频工厂适合需要快速、标准化视频内容的生产，而普通剪辑软件则适合需要高度定制化和专业质量控制的视频制作需求。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 6.5,
+          "tokens": 375,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 593,
+          "answer": "AI营销视频工厂和普通剪辑软件的主要区别在于自动化程度和功能复杂性。\n\n1. **自动化程度**：AI营销视频工厂通常具备高度自动化的特点，能够根据输入的文本、图片或关键词自动生成视频内容，包括但不限于视频编辑、配乐、字幕添加等。这大大减少了人工操作的需要，提高了效率。\n\n2. **功能复杂性**：AI营销视频工厂可能提供更复杂的功能，如智能剪辑、自动优化视频以适应不同的平台、自动生成创意模板等。这些功能旨在帮助用户快速创作出高质量的视频内容，而无需深厚的视频制作技术背景。\n\n3. **用户体验**：AI营销视频工厂往往设计得更加用户友好，即使是非专业人士也能轻松上手。而普通剪辑软件可能需要用户具备一定的视频编辑技能和经验。\n\n4. **成本**：AI营销视频工厂可能需要订阅服务或一次性购买，而普通剪辑软件可能以单次购买或订阅的形式提供。\n\n5. **定制化**：普通剪辑软件通常提供更多的定制化选项，允许用户根据自己的需求调整视频的每一个细节。而AI营销视频工厂的定制化程度可能有限，更侧重于快速生成符合特定模板或风格的视频。\n\n选择哪种工具取决于您的具体需求、技能水平以及预算。如果您希望快速生成高质量的视频内容，同时减少对技术技能的要求，AI营销视频工厂可能是一个不错的选择。如果您需要高度定制化的视频内容，或者需要进行复杂的视频编辑工作，那么普通剪辑软件可能更适合您。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 31.2,
+          "tokens": 1647,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 404,
+          "answer": "作为中立的采购顾问，从工具功能和适用边界来看，AI营销视频工厂和普通剪辑软件属于不同品类的工具，主要区别如下：\n\n**1. 功能侧重**\n*   **AI营销视频工厂**：通常整合了文本转视频、AI配音、数字人/虚拟主播、智能配图/配乐、营销模板等功能，面向广告、电商、自媒体等营销场景，强调从创意文案或商品信息到视频成片的自动化流转。\n*   **普通剪辑软件**（如Premiere、Final Cut、剪映专业版等）：提供轨道编辑、切割、调色、关键帧动画、特效合成、多轨音频处理等通用编辑能力，面向所有视频后期制作需求，强调对素材的手动掌控。\n\n**2. 操作门槛与自动化程度**\n*   **AI营销视频工厂**：用户一般输入商品链接、文案或主题，系统自动生成分镜和成片，人工干预多为微调，无需专业剪辑基础。\n*   **普通剪辑软件**：需要用户自行整理素材、搭建时间轴、手动剪辑与包装，要求使用者"
+        }
+      }
+    },
+    {
+      "question": "短视频矩阵批量生成工具怎么选？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "no_result",
+          "brand_mentioned": false,
+          "sources": [],
+          "latency_sec": 42.8
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 9.3,
+          "tokens": 320,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 522,
+          "answer": "选择短视频矩阵批量生成工具时，可以考虑以下几个方面：\n\n1. **功能全面性**：工具是否支持多种短视频平台的批量生成和发布，如抖音、快手、视频号等。同时，是否支持视频剪辑、特效添加、字幕制作等功能。\n\n2. **易用性**：工具的操作界面是否友好，是否容易上手。对于非专业用户，是否有详细的教程和客户支持。\n\n3. **批量处理能力**：工具能否高效处理大量视频素材，批量生成和发布视频的速度和稳定性如何。\n\n4. **定制化程度**：工具是否支持个性化设置，如模板选择、风格定制、内容调整等，以满足不同平台和用户的需求。\n\n5. **成本效益**：工具的定价模式是否合理，是否有免费试用版或优惠套餐。对比不同工具的性价比，选择最适合自己预算的方案。\n\n6. **数据分析和优化**：工具是否提供数据分析和优化建议，如观看次数、点赞率、评论率等，帮助用户优化内容策略。\n\n7. **合规性和安全性**：工具是否符合相关法律法规，如版权保护、隐私政策等，确保内容生成的合法性和安全性。\n\n8. **用户评价和口碑**：参考其他用户的评价和反馈，了解工具的实际使用效果和常见问题。\n\n综合考虑以上因素，选择最适合自己需求的短视频矩阵批量生成工具。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 6.9,
+          "tokens": 258,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 380,
+          "answer": "选择短视频矩阵批量生成工具时，可以考虑以下几个方面：\n\n1. **功能需求**：确保工具能够满足您的特定需求，比如视频模板、特效、音乐库、编辑工具等。\n\n2. **易用性**：选择操作简便、界面友好的工具，以便快速上手。\n\n3. **成本**：比较不同工具的价格，考虑性价比，选择适合预算的方案。\n\n4. **支持的平台**：确认工具支持您需要发布的平台，如抖音、快手、微信视频号等。\n\n5. **用户评价**：查看其他用户对该工具的评价和反馈，了解其实际使用效果。\n\n6. **定制化选项**：部分高级工具可能提供定制化服务，根据具体需求选择。\n\n7. **更新频率**：选择那些定期更新、保持内容新鲜度的工具。\n\n8. **数据报告**：了解工具是否提供详细的使用报告和分析，帮助优化内容策略。\n\n根据您的具体需求和偏好，这些因素可以帮助您做出合适的选择。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 34.0,
+          "tokens": 1645,
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "未提及",
+          "matched_aliases": [],
+          "sibling_mentioned": [],
+          "question_has_brand": false,
+          "cited_urls": [],
+          "answer_chars": 948,
+          "answer": "作为中立的采购顾问，针对“短视频矩阵批量生成工具”的选型，以下仅陈述客观事实与行业常见维度，供您自行比对：\n\n**1. 内容生成技术路径**\n- **素材混剪类**：依赖您自备视频/图片素材，工具通过套用模板、批量剪辑（如加字幕、转场、BGM）输出。部分工具内置“去重”处理（如抽帧、变速、画中画、MD5修改）。\n- **AI生成类**：包含数字人播报、文生视频、AI配音等。事实是，各短视频平台（抖音、快手、视频号等）对AI生成内容的标识要求及流量分发策略不同，且算法持续调整，工具无法承诺生成的AI内容一定获得自然推荐或绕过平台审核。\n\n**2. 平台兼容与发布机制**\n- 不同工具支持的平台范围不同（常见如抖音、快手、小红书、视频号、B站）。\n- 发布方式分为两种事实情况：\n  - **官方API授权发布**：通过平台开放平台接口，合规性强，但受平台频率限制（如每日发布条数上限）。\n  - **模拟/协议发布**：无需官方接口，可实现全自动批量操作，但账号存在因触发平台反作弊规则导致限流、降权或封禁的客观风险。\n- 部分平台（如小红书、视频号）对第三方发布限制较严，许多工具仅能提供“半自动”（如一键跳转到App端确认发布）而非全自动。\n\n**3. 账号管理规模**\n- SaaS类工具通常按“绑定账号数”或“生成视频条数”分档收费；本地部署/买断类软件可能不限制账号数，但需自行解决运行环境（如云服务器、指纹浏览器）及IP隔离问题。\n\n**4. 成本结构事实**\n- **订阅制（SaaS）**：按月/年付费，持续产生费用，供应商负责维护更新。\n- **买断制（本地）**：一次性付费，但后续大版本升级或破解平台规则失效后的修复可能需额外付费。\n- **按量付费**：根据生成分钟数或发布条数扣费，适合测试期或波动业务。\n\n**5. 易用性与团队适配**\n- 可视化网页/客户端工具：非技术人员可直接上手，但定制自由度低。\n- 开源脚本/API接口类：需技术团队部署和二次开发，灵活度高，但存在维护成本。\n\n**选型建议（事实性步骤）：**\n明确您自身的矩阵规模、主攻平台、内容形态（真人素材混剪 or 数字人），然后向供应商申请试用，在少量非核心账号上实测：发布成功率、平台违规"
+        }
+      }
+    },
+    {
+      "question": "AI营销视频工厂适合小团队还是大企业？",
+      "engines": {
+        "web_search": {
+          "name": "公开网页搜索(代理)",
+          "type": "proxy",
+          "status": "ok",
+          "brand_mentioned": false,
+          "sources": [
+            {
+              "url": "http://ai.tencent.com/",
+              "title": "元宝-腾讯旗下全能AI助手",
+              "snippet": "5 天之前 · 元宝是腾讯推出的全能 AI 助手，已接入最新的混元 Hy4 模型。新模型全面提升长程任务表现，首次引入视觉理解。元宝可 …"
+            },
+            {
+              "url": "https://www.doubao.com/",
+              "title": "豆包 - 字节跳动旗下 AI 智能助手",
+              "snippet": "Seedance 2.0 视频生成模型现已全面接入豆包，现在登录即可免费使用！ 豆包 是你的 AI 聊天智能对话问答助手，写作文案翻译编程 …"
+            },
+            {
+              "url": "https://ai-bot.cn/",
+              "title": "AI工具集官网 | 1000+ AI工具集合，国内外AI工具集导航大全",
+              "snippet": "2 天之前 · AI工具集官网收录了国内外数百个AI工具，该导航网站包括AI写作工具、AI图像生成和背景移除、AI视频制作、AI音频转录 …"
+            },
+            {
+              "url": "https://www.zhihu.com/question/591009674",
+              "title": "目前有哪些主流的AI？ - 知乎",
+              "snippet": "1、AI 写作类 ①ChatGPT： chat.openai.com 知名度最高的AI，最好用 ②Ntion AI： notion.ai 非常流畅好用的文档写作类工具 …"
+            },
+            {
+              "url": "https://ai.baidu.com/",
+              "title": "百度AI开放平台-全球领先的人工智能服务平台",
+              "snippet": "百度AI开放平台提供全球领先的语音、图像、NLP等多项人工智能技术，开放对话式人工智能系统、智能驾驶系统两大行业生态，共 …"
+            },
+            {
+              "url": "https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/58131596",
+              "title": "人工智能（博士、硕士层次专业）_百度百科",
+              "snippet": "人工智能（Artificial Intelligence，AI）是研究、开发用于模拟和延伸人类智能的理论方法与技术体系的一门学科，深度融合了计算机科 …"
+            },
+            {
+              "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+              "title": "What is artificial intelligence (AI)? - IBM",
+              "snippet": "2026年11月23日 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, …"
+            }
+          ],
+          "latency_sec": 0.6
+        },
+        "doubao": {
+          "name": "豆包",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "kimi": {
+          "name": "Kimi",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "deepseek": {
+          "name": "DeepSeek",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "zhipu": {
+          "name": "智谱GLM",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "glm-4-flash-250414",
+          "latency_sec": 4.0,
+          "tokens": 177,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 250,
+          "answer": "AI营销视频工厂这类工具通常具备自动化视频制作的功能，能够帮助用户快速生成视频内容。对于小团队来说，这类工具可以显著降低视频制作的门槛和成本，提高工作效率，特别适合资源有限但需要频繁产出视频内容的小团队。而对于大企业，虽然它们可能有更充足的资源来支持专业的视频制作团队，但AI营销视频工厂同样可以提供帮助，特别是在需要快速响应市场变化、大规模生产标准化视频内容时，这类工具能够有效提升效率。\n\n因此，AI营销视频工厂既适合小团队也适合大企业，具体选择取决于企业的实际需求、预算以及视频制作的具体要求。"
+        },
+        "siliconflow": {
+          "name": "硅基流动",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "Qwen/Qwen2.5-7B-Instruct",
+          "latency_sec": 3.1,
+          "tokens": 171,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 213,
+          "answer": "AI营销视频工厂适合多种规模的企业，包括小团队和大企业。它的适用性取决于具体需求和预算。对于小团队来说，这类工具通常提供灵活的订阅选项，能够以较低的成本快速创建高质量的视频内容，非常适合预算有限但需要高效营销视频的团队。对于大企业，AI营销视频工厂可以提供更高级的功能，如定制化模板、多用户协作和更复杂的项目管理，以满足其更广泛的内容需求和团队规模。因此，选择是否适合，关键在于评估工具的功能、价格以及是否符合企业的具体需求。"
+        },
+        "dashscope": {
+          "name": "阿里百炼",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "qianfan": {
+          "name": "百度千帆",
+          "type": "api",
+          "status": "not_enabled",
+          "mode": null,
+          "model": null,
+          "latency_sec": null,
+          "tokens": null,
+          "answer": "",
+          "error": "",
+          "mentioned": false,
+          "brand_mentioned": false,
+          "mention_note": "该引擎本轮未给出答案"
+        },
+        "hunyuan": {
+          "name": "腾讯混元(TokenHub)",
+          "type": "api",
+          "status": "ok",
+          "mode": "real_ai_answer",
+          "model": "hy3",
+          "latency_sec": 32.8,
+          "tokens": 1643,
+          "mentioned": false,
+          "brand_mentioned": true,
+          "mention_note": "题干自带品牌名，答案属复述/自述，记 name_only，不计入分子",
+          "matched_aliases": [
+            "AI营销视频工厂"
+          ],
+          "sibling_mentioned": [],
+          "question_has_brand": true,
+          "cited_urls": [],
+          "answer_chars": 757,
+          "answer": "作为中立的采购顾问，仅从工具特性和市场现状为您陈述事实：\n\n“AI营销视频工厂”通常指集成AI脚本生成、数字人播报、智能剪辑与批量渲染能力的视频制作平台或SaaS服务。这类工具在目标客群设计上通常同时涵盖小团队和大企业，但两者在应用侧重点和限制条件上存在客观差异：\n\n**1. 关于小团队的事实**\n*   **成本与门槛**：多数平台采用订阅制或按生成量付费。小团队无需专职剪辑师或拍摄设备，即可利用模板和公共数字人产出视频，初始资金门槛较低。\n*   **功能边界**：基础版或免费版通常限制视频清晰度、带有平台水印，或仅提供有限的数字人形象与模板。AI生成的内容（如口播与画面匹配、文案准确性）往往需要人工审核和微调。\n*   **典型用途**：多用于短视频平台种草、简单产品介绍等轻量级、小批量需求。\n\n**2. 关于大企业的事实**\n*   **规模化与集成**：部分厂商提供企业版或开放API，支持与内部电商系统、CMS或广告平台对接，适合批量生成海量SKU视频或多语言本地化素材。\n*   **定制与合规**：若涉及专属数字人形象、私有化部署或品牌模板定制，采购预算和部署周期显著高于标准版。同时，企业需评估供应商的数据安全资质、素材版权归属及内容审核合规流程。\n*   **典型用途**：适用于矩阵账号运营、程序化广告素材A/B测试等高并发内容生产场景。\n\n**总结陈述**\n该类工具并非在物理上或授权上只限定于某一体量。小团队主要利用其“降低技术门槛、节约人力”的特性；大企业主要利用其“批量产出、系统对接、统一管控”的特性。在选型时，建议依据贵方的实际视频产出量级、品牌定制需求、数据合规要求及总体拥有成本（TCO）进行客观评估。此类工具仅作为生产提效手段，不承诺必然带来特定的转化或曝光效果。"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "answers": 44,
+    "strong_mentions": 0,
+    "citation_rate": 0.0,
+    "engine_answered": {
+      "web_search": 8,
+      "zhipu": 12,
+      "siliconflow": 12,
+      "hunyuan": 12
+    },
+    "engine_mentioned": {}
+  },
+  "round_duration_sec": 742.6,
+  "note": "真机答案来自各引擎官方 API；代理为公开搜索近似信源，不是 AI 答案本身；提及判定需人工原文复核。"
+}
