@@ -1,8 +1,8 @@
 {
-  "name": "AI营销视频工厂 · GEO 可核验监测结果（v4 基线锚点 + 2026-12-15 首轮标准集 12 问句）",
+  "name": "AI营销视频工厂 · GEO 可核验监测结果（v4 基线锚点 + 2026-12-16 首轮标准集 12 问句）",
   "description": "2026-12-02 v4 零预算基线的公开可核验监测结果。全部数字取自真机与 data 原始快照，未作推断。",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-16",
   "inLanguage": "zh-CN",
   "creator": {
     "@type": "SoftwareApplication",
@@ -263,11 +263,21 @@
       "name": "2026-12-15 证据链（逐题逐引擎哈希与命中判定）",
       "url": "data/evidence_2026-12-15_std12.json",
       "sha256": "9068209275f68eca3e1f5c489c08960500cc7470dffc200af25841fd3d7720fb"
+    },
+    {
+      "name": "2026-12-16 原始快照（AI 回答逐字留痕）",
+      "url": "data/monitor_2026-12-16_std12.json",
+      "sha256": "b8d407230b940fb048b388c5c26f79d9b38b279f256ea0603dc197b0c04e90d3"
+    },
+    {
+      "name": "2026-12-16 证据链（逐题逐引擎哈希与命中判定）",
+      "url": "data/evidence_2026-12-16_std12.json",
+      "sha256": "325983b5850ef7a19a5dbf7019b7cb0ea8878725d35f5ca5d5b6262d98aa6cc1"
     }
   ],
   "disclaimer": "本页面仅公开已复核的 v4 真机与 data 观测数据。收录与引用由各引擎独立决定，不作承诺；基线首轮无历史可比，不对外作趋势判断。不向大模型内部写入内容，不做提示词注入、批量喂料或刷引用；公开搜索代理不计入真机分母。",
   "latestRun": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "questionSet": "std12",
     "questionSetLabel": "首轮标准集 12 问句",
     "relationship": "not_comparable",
@@ -277,16 +287,16 @@
     "answer_count": 44,
     "mention_count": 0,
     "citation_rate": "0.0000（0/44）",
-    "round_duration_sec": 742.6,
+    "round_duration_sec": 715.2,
     "engines_answered": {
       "web_search": 8,
       "zhipu": 12,
       "siliconflow": 12,
       "hunyuan": 12
     },
-    "runSnapshotSha256": "0ee5b3729930aa257b240c3d27b10bf47498dc1bb0e071b7ede50f608651910b",
+    "runSnapshotSha256": "b8d407230b940fb048b388c5c26f79d9b38b279f256ea0603dc197b0c04e90d3",
     "runSnapshotSha256Note": "规范化 JSON（sort_keys、紧凑分隔符）哈希，与 GEO自动化引擎 verify 输出同口径",
-    "runSnapshotFileSha256": "69cfe4d21854f0fee3f0ab875718f3638c83060d0c7f2c156d24db08fbfcfa68"
+    "runSnapshotFileSha256": "48817161d793c5eb22bd43d4fef7bf7be3429d5d19e1927fbf79cb809e1ed887"
   },
   "runHistory": [
     {
@@ -429,6 +439,17 @@
       "round_duration_sec": 742.6,
       "relationship": "not_comparable",
       "runSnapshotSha256": "0ee5b3729930aa257b240c3d27b10bf47498dc1bb0e071b7ede50f608651910b"
+    },
+    {
+      "date": "2026-12-16",
+      "questionSet": "std12",
+      "label": "首轮标准集 12 问句首轮实测",
+      "answer_count": 44,
+      "mention_count": 0,
+      "citation_rate": "0.0000（0/44）",
+      "round_duration_sec": 715.2,
+      "relationship": "not_comparable",
+      "runSnapshotSha256": "b8d407230b940fb048b388c5c26f79d9b38b279f256ea0603dc197b0c04e90d3"
     }
   ]
 }
